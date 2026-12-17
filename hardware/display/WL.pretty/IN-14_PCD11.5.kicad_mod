@@ -1,4 +1,4 @@
-(footprint "IN-14_PCD11.5" (version 20241229) (generator "worldline") (layer "F.Cu") 
+(footprint "IN-14_PCD11.5" (version 20241229) (generator "worldline") (layer "F.Cu")
   (property "Reference" "REF**" (at 0.00000 11.90000 0) (layer "F.SilkS") (effects (font (size 1.1 1.1) (thickness 0.17))))
   (property "Value" "IN-14" (at 0.00000 -11.50000 0) (layer "F.Fab") (effects (font (size 1.1 1.1) (thickness 0.17))))
   (attr through_hole)
