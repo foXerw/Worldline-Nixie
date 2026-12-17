@@ -9,3 +9,6 @@
 
 - [管型、原厂数据与材料预算](docs/selection.md)
 - [整机分工与验证计划](docs/design.md)
+- [八管显示上板与 KiCad 9 工程](hardware/display/)
+- [上板原理图](docs/WL-001-D.pdf) · [A4 原尺寸纸样](docs/fit-check.pdf) · [整板 STEP](docs/WL-001-D.step)
+- [焊接手册草案 01 · 看方向与断电检查](docs/assembly.md)

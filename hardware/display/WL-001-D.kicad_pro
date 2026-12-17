@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "filename": "WL-001-D.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 1.2,
+        "min_track_width": 0.3,
+        "min_copper_edge_clearance": 3.0,
+        "min_hole_clearance": 0.5,
+        "min_through_hole_diameter": 0.8,
+        "min_silk_clearance": 0.16,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.13
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 1.2,
+        "track_width": 0.4,
+        "via_diameter": 1.2,
+        "via_drill": 0.8
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "sheets": [
+    [
+      "d504d9b0-eeba-5485-96f0-f9383a5f0e34",
+      "Display"
+    ]
+  ]
+}
