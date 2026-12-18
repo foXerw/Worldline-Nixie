@@ -13,6 +13,8 @@
 
 ## 电路分工
 
+[驱动与故障验收评审稿 A](../hardware/v4/architecture.md) 已细化静态驱动方案。可先在电脑上运行 [71 路低压测试与接收模型](../hardware/v4/)。
+
 ```mermaid
 flowchart LR
   P[外接隔离低压适配器] --> F[输入保护]

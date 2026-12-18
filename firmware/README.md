@@ -1,5 +1,7 @@
 # 世界线跳跃
 
+[V4 独立测试程序](WorldlineLogic/) 专用于 [WL-04-L 低压台架](../hardware/v4/)。[接收端模型](review/receiver.hpp) 仅在电脑上运行。两者均不可用于驱动真管。
+
 [低压练习 00–03](../docs/practice/)使用 [WorldlineTrainer](WorldlineTrainer/) 中的程序。桌面和练习版共用一份 [display.hpp](WorldlineTrainer/display.hpp)，外层同名头文件只转发包含路径。
 
 ## 桌面演示
