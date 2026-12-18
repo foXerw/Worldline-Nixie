@@ -2,11 +2,24 @@
 
 [所有版本](README.md)　/　[程序目录](../../firmware/WorldlineTrainer/)　/　[下一版](digit.md)
 
+<a id="lab"></a>
+
+## 手上没有零件时，先玩五分钟
+
+1. [下载项目 ZIP](https://github.com/foXerw/Worldline-Nixie/archive/refs/heads/main.zip) 并解压，打开 `docs → practice → lab.html`。也可以进入[单文件页面](lab.html)，用 GitHub 的 **Download raw file** 下载后在浏览器打开。GitHub 文件预览只展示源码。
+2. 点一次橙色的「世界线跳跃」。确认最后停在 `0.571024`，第二格始终只亮小数点。
+3. 在自定义读数框输入 `0.012345`，点「跳到这里」，然后点「数字自检」。自检结束应恢复你的读数，按一次 BOOT 可回到 `1.048596`。
+4. 点「开始接线练习」，左侧读数会熄灭。先点 ESP32 引脚，再点小屏引脚。第一轮练习会交换 VCC 与 GND 的排列。看清名称再配对，点「检查并模拟上电」。想看答案时点「看示范」。
+
+![离线练习台](lab-preview.png)
+
+页面只模拟显示与引脚配对，不访问串口，也不检测电气故障。**只在页面里试接错线。实物接线必须先拔 USB，确认电源极性正确后才能通电。** 练习页为便于阅读裁去了屏幕上下空白。实际跳跃时经过的中间数字可能不同。
+
 ## 第一单只买这些
 
 | 数量 | 搜索关键词 | 购买时看什么 |
 |---:|---|---|
-| 1 | ESP32-DevKitC V4 ESP32-WROOM-32E 38 针 | 选已焊双排排针、有 BOOT 与 EN 按键的经典 ESP32。C3、S3 和 30 针板的图不同 |
+| 1 | ESP32-DevKitC V4 ESP32-WROOM-32E 38 针 4 MB | 选已焊双排排针、有 BOOT 与 EN 按键的经典 ESP32。C3、S3 和 30 针板的图不同 |
 | 1 | Micro USB 数据线 | 对应乐鑫原版板。其他接口要按实物配，确认能传数据 |
 | 1 | 0.96 寸 OLED 128×64 SSD1306 I2C 4 针 | 模块明确支持 3.3 V，带板载 I²C 上拉、已焊公针。单色黄或白都可以。排除 SH1106、128×32、SPI |
 | 4 | 杜邦线 母对母 10 cm | 两头都是插孔。建议红、黑、蓝、绿各一，按丝印确认连接 |
@@ -17,15 +30,26 @@
 
 ## 00　只插 USB
 
-1. 下载[仓库 ZIP](https://github.com/foXerw/Worldline-Nixie/archive/refs/heads/main.zip)并解压。安装 [Arduino IDE 2](https://www.arduino.cc/en/software/)。保留整个 `firmware/WorldlineTrainer` 文件夹，双击里面的 `WorldlineTrainer.ino`。其余三个头文件和它在同一目录。
+1. 使用上面解压的完整仓库。安装 [Arduino IDE 2](https://www.arduino.cc/en/software/)。保留整个 `firmware/WorldlineTrainer` 文件夹，双击里面的 `WorldlineTrainer.ino`。其余三个头文件和它在同一目录。
 2. 在 Arduino IDE 的「首选项 → 其他开发板管理器网址」添加下方地址。已有地址就另起一行。
 
    ```text
    https://espressif.github.io/arduino-esp32/package_esp32_index.json
    ```
 
-3. 左侧开发板管理器搜索 `esp32`，安装 **esp32 by Espressif Systems** 的 3.x 版本。练习代码使用 C++17 和内置 Wire 库，无需手动安装 OLED 库。安装步骤也见[乐鑫说明](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)。
-4. 这时开发板上不要接任何外设。插 USB，选择「工具 → 开发板 → ESP32 Dev Module」，再选插入后新增的串口。先点 ✓ 验证，再点 → 上传。若上传后窗口只显示最后一行，在空闲时发送小写 j 就能再次查看读数。
+3. 左侧开发板管理器搜索 `esp32`，安装 **esp32 by Espressif Systems 3.3.10**，这是本版验证过的版本。练习代码使用 C++17 和内置 Wire 库，无需手动安装 OLED 库。安装步骤也见[乐鑫说明](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)。
+4. 这时开发板上不要接任何外设。插 USB，选择「工具 → 开发板 → ESP32 Dev Module」，再选插入后新增的串口。按以下设置检查「工具」菜单。先点 ✓ 验证，确认板上没有需保留的旧程序，再点 → 上传。上传会替换原有程序。
+
+   | 设置 | 本次验证用值 |
+   |---|---|
+   | Flash Mode（闪存模式） | DIO |
+   | Flash Frequency（闪存频率） | 40 MHz |
+   | Flash Size（闪存容量） | 4 MB，仅限对应容量的开发板 |
+   | Partition Scheme（分区） | Default 4MB with spiffs |
+   | PSRAM | Disabled |
+
+   [本次编译和模拟](../../firmware/README.md#esp32)使用经典 ESP32 和 4 MB 闪存。购买前请确认型号和容量，其他容量以及 C3、S3 版本需要单独核对。
+
 5. 打开右上角串口监视器，选择 **115200** 波特率。轻按一下 EN 重新启动。看到 `No OLED. Serial and LED mode.` 在这一步属于正常现象。
 6. 等串口出现 `1.048596` 和 `READY`。短按一次 BOOT，等数字停稳。也可以在串口输入小写 `j` 发送。不要在插 USB 或按 EN 时一直按住 BOOT，那会进入下载模式。
 
@@ -37,6 +61,20 @@
 | 停稳后发送小写 t | 各数字位同步显示 0–9，保留小数点，然后显示 1.234567，约 10.4 秒后回到原值 |
 
 跳跃和自检期间程序忽略新命令。按键防抖约 35 ms，长按不连发。串口会逐行显示读数。想看上电过程时先开监视器再轻按 EN。
+
+### 输入你自己的世界线
+
+在 Arduino IDE 的串口监视器选「新行 / Newline」，看到 `READY` 后，在发送框里一次输入一行，再按回车。
+
+| 发送内容 | 预期结果 |
+|---|---|
+| `s` | 查看屏幕状态和当前读数，无需重启 |
+| `0.012345` | 跳到该值。必须恰好是一位整数、英文点、六位数字，无空格 |
+| `0.0123456` | 多了一位。应提示 `INVALID` 并保留原值 |
+| `t` | 逐个检查数字，结束后恢复刚才设置的值 |
+| `j` 或短按 BOOT | 如果刚用过自定义读数，先回到 `1.048596`，再按就继续预设循环 |
+
+自定义读数只保存在内存，断电或按 EN 后清除。只发数字且串口选择了「无行结束符」时，程序会等最后一个字节到达约 0.6 秒再识别整行。在等待期间不要连续发送两条命令。
 
 <a id="oled"></a>
 
@@ -53,7 +91,7 @@
 | IO22 | SCL，有些板写 SCK | 时钟 |
 | IO21 | SDA | 数据 |
 
-逐线核对，再插 USB。无需换程序。串口会打印 `OLED found`，屏幕与串口同步。程序依次探测七位地址 0x3C 和 0x3D。按 00 的表重复一次，确认第二格只显示点。练习结束后拔掉 USB，避免长时间固定显示。
+逐线核对，再插 USB。无需换程序。串口应打印 `OLED found: 0x3C` 或 `OLED found: 0x3D`，屏幕与串口同步。错过启动日志可等停稳后发送 `s`。程序依次探测七位地址 0x3C 和 0x3D。按 00 的表重复一次，确认第二格只显示点。练习结束后拔掉 USB，避免长时间固定显示。
 
 ## 出错时先找最小故障范围
 
@@ -61,7 +99,7 @@
 |---|---|
 | Arduino IDE 没有新增端口 | 换一根确认可传数据的线和 USB 口。确认板上 USB 转串口芯片，原版常用 CP210x，按厂家说明安装驱动 |
 | 找不到 display.hpp 或 trainer.hpp | 解压整个仓库再开草图，确认同目录下有四个源文件。不要只复制 .ino |
-| 编译提示 string_view 不存在 | 核对所选开发板和 Espressif 3.x 开发包。程序还没在目标工具链实编，保留第一条报错 |
+| 编译提示 string_view 不存在 | 核对所选开发板和 Espressif 3.3.10 开发包。若仍失败，保留编译输出的第一条报错 |
 | 上传卡在 Connecting | 关占用端口的其他软件，按住 BOOT 再上传，看到写入百分比后松开，完成后按 EN |
 | 串口读数正确，打印 No OLED 或 I2C error | 拔掉 USB，核对 3V3、地线和 IO21、IO22，有没有插错排。修正后重启 |
 | 串口打印 OLED found 但画面缺行或全黑 | 地址有应答也不能确认驱动型号。检查屏幕是否真为 128×64 的 SSD1306 四针 I²C 模块 |

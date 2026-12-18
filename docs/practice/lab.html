@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>世界线跳跃 · 低压练习台</title>
+<style>
+:root{--ink:#182629;--muted:#536361;--orange:#ff8939;--thin:#d2d7ce;--paper:#fffef8;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background-color:#f1f1e9;background-image:radial-gradient(#172c3020 .8px,transparent .8px);background-size:18px 18px;font:15px/1.6 system-ui,"Microsoft Yahei",sans-serif}
+main{max-width:1160px;margin:auto;padding:36px 28px}
+header,.line,.buttons,.pins,.rack,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:20px;border-bottom:1px solid #bac3ba}
+.brand,.micro,.tag,.pin,.screen-name,.button-code,kbd{font:700 13px var(--mono);letter-spacing:.06em}
+.brand{display:flex;align-items:center;gap:12px;font-size:16px;letter-spacing:.12em}
+.brand svg{width:46px;background:#182629;padding:8px;border-radius:7px}
+.tag{padding:6px 9px;border:1px solid #a1aaa2;border-radius:5px;font-size:12px;letter-spacing:0}
+h1{font-size:clamp(30px,3.6vw,44px);margin:28px 0 4px;line-height:1.25;letter-spacing:-.04em}
+p{margin:0}h2{font-size:22px;line-height:1.35;margin:0}
+.lead,.foot,.detail{color:var(--muted)}
+.rack{align-items:stretch;gap:22px;margin:26px 0 18px}
+.card{min-width:0;border-radius:20px;padding:26px 28px;box-shadow:0 8px 18px #2b342a0b,0 2px 2px #2b342a0c}
+.instrument{flex:1.17;background:linear-gradient(140deg,#2a3739,#161e21);color:#f7f5e9;border:1px solid #0b171b}
+.wiring{display:flex;flex-direction:column;flex:1;background:var(--paper);border:1px solid #c6cec3}
+.screen-name{color:#e1e8df;letter-spacing:.12em}
+.live{color:#c3eed5;display:flex;align-items:center;gap:7px}
+.live:before{content:"";display:block;background:#91eabf;width:7px;height:7px;border-radius:50%;box-shadow:0 0 8px #58c4956b}
+.live.off{color:#b1bdb9}.live.off:before{background:#9ca69e;box-shadow:none}
+.bezel{margin:20px 0 22px;border-radius:13px;border:1px solid #495356;background:#0d1314;box-shadow:inset 0 3px 6px #060a0c;position:relative;padding:6% 5% 4%}
+.bezel:before,.bezel:after{content:"";position:absolute;top:11px;bottom:11px;width:5px;background:radial-gradient(circle at 50% 3px,#566362 2px,transparent 3px),radial-gradient(circle at 50% calc(100% - 3px),#566362 2px,transparent 3px)}
+.bezel:before{left:11px}.bezel:after{right:11px}
+canvas{display:block;width:100%;aspect-ratio:128 / 48;image-rendering:pixelated;filter:drop-shadow(0 0 5px #ff740b70)}
+.status{color:#a6b6b4;font:13px/1.5 var(--mono);display:flex;gap:8px;justify-content:space-between;padding-top:10px;border-top:1px solid #263234}
+button,input{font:inherit;border-radius:8px}
+button{cursor:pointer;font-weight:650;min-height:46px;padding:9px 15px;transition:background .15s,transform .15s;border:1px solid transparent;background:var(--ink);color:#fff}
+button:hover:not(:disabled){filter:brightness(1.1);transform:translateY(-1px)}
+button:active:not(:disabled){transform:translateY(1px)}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #368cde;outline-offset:3px}
+.buttons button{flex:1}
+.buttons .primary{flex:1.35}
+.primary{color:#271a0c;background:var(--orange);box-shadow:inset 0 -2px 0 #b8410360}
+.alt{background:#364446;color:white;border-color:#566262}
+.button-code{padding-left:8px;opacity:.8}
+form{margin-top:22px}
+form label{display:block;color:#d2dcd8;margin-bottom:7px;font-size:14px}
+input{min-width:0;width:100%;flex:1;background:#131d20;color:#fafbf6;border:1px solid #596665;font:20px var(--mono);letter-spacing:.08em;height:46px;padding-left:13px}
+#formHint{font-size:13px;margin:8px 0 0;color:#b6c7c5}
+#formHint.bad{color:#ffb982}
+.detail{font-size:14px;margin:7px 0 18px}
+.pin-head,.pins{display:grid;grid-template-columns:1fr 1fr;gap:28%}
+.pin-head{color:#596c65;font:700 14px var(--mono);margin:16px 0 9px;text-align:center}
+.panel{position:relative;isolation:isolate}
+#leads{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.pins{row-gap:11px;position:relative}
+.pin{width:100%;height:44px;min-height:44px;font-size:16px;position:relative;background:#eff2ee;color:var(--ink);border:1px solid #c6d1c8}
+.pin[data-side="right"]{background:#e7eef2;border-color:#c2d1d7}
+.pin:disabled{opacity:1}
+.pin::after{content:"";display:block;position:absolute;top:50%;transform:translateY(-50%);height:10px;width:10px;background:var(--pin,#abb3ae);border-radius:50%;box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--pin,#abb3ae)}
+.pin[data-side="left"]::after{right:-5px}.pin[data-side="right"]::after{left:-5px}
+.pin.selected{background:#fff0dd;border:2px solid #d97532;color:#8e3b0b}
+.pin.bad{border-color:#bd402f;color:#a02a19;background:#fff0ec}
+#guide{font-size:14px;line-height:1.6;padding:13px 0;min-height:72px;color:#1b654e}
+#guide.bad{color:#a12d20}
+.wiring .buttons{gap:10px;margin-top:auto}.wiring button{padding-inline:8px}
+.secondary{background:transparent;color:var(--ink);border:1px solid #9ba9a0}
+.foot{align-items:flex-start;border-top:1px solid #bfc7bc;padding-top:16px;font-size:14px}
+.foot p:last-child{font:13px var(--mono);white-space:nowrap;padding-top:4px}
+@media(max-width:830px){
+ .rack{flex-direction:column}.instrument,.wiring{flex:auto}main{max-width:610px;padding:24px 16px}
+ .card{padding:22px}.foot{display:block}.foot p:last-child{margin-top:10px}
+}
+@media(max-width:470px){
+ .brand{font-size:13px;gap:7px}.tag{font-size:11px}.brand svg{width:36px}
+ main{padding:17px 12px}.rack{margin-top:16px;gap:16px}.card{padding:18px 16px}
+ h1{margin-top:22px}.lead{font-size:14px}.button-code{padding-left:3px;font-size:11px}
+ button{padding-inline:10px;font-size:14px}.buttons{gap:8px}.screen-name,.micro{font-size:12px}.status{font-size:11px}
+ .bezel{padding:7% 6% 5%}.bezel:before{left:7px}.bezel:after{right:7px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand"><svg viewBox="0 0 36 24" aria-hidden="true"><path stroke="#ff8939" stroke-width="3" fill="none" d="M1 12h8l5-9 7 18 5-9h9"/></svg>WORLDLINE NIXIE</div>
+ <span class="tag">WL–001 / 低压练习</span>
+</header>
+<h1>世界线跳跃练习台</h1>
+<p class="lead">先按一次跳跃，再试着接好 OLED 的四根线。整页离线运行，不会读写真实开发板。</p>
+<div class="rack">
+<section class="card instrument" aria-label="模拟显示与按键">
+ <div class="line"><span class="screen-name">01 &nbsp; OLED · 128×64</span><span class="live micro" id="live">READY</span></div>
+ <div class="bezel">
+  <canvas id="face" width="128" height="48" role="img" aria-label="模拟读数"></canvas>
+  <div class="status"><span id="serial" role="status">1.048596</span><span>115200 &nbsp; / &nbsp; SIM</span></div>
+ </div>
+ <div class="buttons">
+   <button id="jump" class="primary">世界线跳跃 <span class="button-code">BOOT</span></button>
+   <button id="test" class="alt">数字自检 <span class="button-code">t</span></button>
+ </div>
+ <form id="custom" novalidate>
+  <label for="reading">自定义读数</label>
+  <div class="line"><input type="text" id="reading" value="0.012345" inputmode="decimal" autocomplete="off" aria-describedby="formHint" spellcheck="false"><button class="alt" id="send">跳到这里</button></div>
+  <p id="formHint" role="status">一位整数、英文小数点、六位小数。按 BOOT 回到预设。</p>
+ </form>
+</section>
+<section class="card wiring" aria-label="接线练习">
+ <div class="line"><h2>四线接法</h2><span class="micro" id="counter">4 / 4</span></div>
+ <p class="detail">按引脚名称配对。不同小屏的电源脚可能互换。</p>
+ <div class="pin-head"><span>ESP32</span><span>SSD1306</span></div>
+ <div class="panel"><svg id="leads" aria-hidden="true"></svg><div class="pins" id="pins"></div></div>
+ <div id="guide" role="status"></div>
+ <div class="buttons">
+  <button id="reset" class="secondary">开始接线练习</button>
+  <button id="check">检查接线</button>
+ </div>
+</section>
+</div>
+<div class="foot"><p><b>实物接线前先拔 USB。</b> 小屏只用 3V3 供电。练习通过后仍要对照实物丝印检查电源与地线。</p><p>ESP32-DevKitC V4 · 3V3</p></div>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const displayCtx = el('face').getContext('2d');
+const preset = ['1.048596','0.571024','0.337187'];
+let position = 0, active = preset[0], powered = true, task = 0;
+const digits = [63,6,91,79,102,109,125,7,127,111];
+const segments = [[2,14,10,3],[11,17,3,13],[11,33,3,13],[2,46,10,3],
+                  [0,33,3,13],[0,17,3,13],[2,30,10,3],[5,45,4,4]];
+// Same coordinates as oled.hpp with the unused eight top/bottom rows cropped.
+function draw(value) {
+  displayCtx.clearRect(0,0,128,48);
+  displayCtx.fillStyle = '#ffb451';
+  for (let i=0;i<value.length;i++) {
+    const mask = value[i]==='.' ? 128 : digits[Number(value[i])];
+    segments.forEach(([x,y,w,h],bit) => {
+      if (mask & (1<<bit)) displayCtx.fillRect(16*i+1+x,y-8,w,h);
+    });
+  }
+  el('face').setAttribute('aria-label',value || '模拟电源关闭');
+}
+function updateStatus(state) {
+  el('live').textContent=state;
+  el('live').classList.toggle('off',!powered);
+  for(const id of ['jump','test','send','reading']) el(id).disabled=state!=='READY';
+  el('serial').textContent=state==='READY' ? active : state==='OFF' ? 'USB 已拔下' :
+                          state==='TEST' ? '0–9  /  1.234567' : '正在跳跃…';
+}
+function stop() {
+  clearTimeout(task);
+  task=0;
+  draw(powered ? active : '');
+  updateStatus(powered ? 'READY':'OFF');
+}
+function run(test=false) {
+  if (!powered || task) return;
+  const start = performance.now(), seed = (start|0)^0x1048596;
+  updateStatus(test?'TEST':'JUMP');
+  function tick(){
+    const elapsed=Math.floor(performance.now()-start);
+    if(elapsed >= (test?10400:1680)){stop();return;}
+    if(test){
+      const n=Math.floor(elapsed/800);
+      draw(n<10 ? n+'.'+String(n).repeat(6) : '1.234567');
+    }else{
+      const output=Array.from(active,(char,i)=>{
+        const k=i===0?0:i-1;
+        if(i===1 || elapsed>=600+180*k) return char;
+        const delta=Math.floor(elapsed/(50+k*3));
+        return String((((seed>>>(k*4))&15)+delta*(k%2?3:7))%10);
+      });
+      draw(output.join(''));
+    }
+    task=setTimeout(tick,test ? 40 : 20);
+  }
+  tick();
+}
+function hint(error=false){
+  el('formHint').classList.toggle('bad',error);
+  el('formHint').textContent=error?'格式有误。请试试 0.012345，原读数已保留。':'一位整数、英文小数点、六位小数。按 BOOT 回到预设。';
+}
+el('jump').onclick=()=>{
+  hint();position=(position+1)%preset.length;active=preset[position];run();
+};
+el('test').onclick=()=>run(true);
+el('custom').onsubmit=e=>{
+  e.preventDefault();
+  if(!powered || task)return;
+  const value=el('reading').value;
+  if(!/^[0-9]\.[0-9]{6}$/.test(value)){hint(true);return;}
+  hint();position=-1;active=value;run();
+};
+
+// Each left-hand pin has exactly one correct destination. Never use row index as a pin ID.
+const esp=['3V3','GND','IO22','IO21'];
+const oled=['VCC','GND','SCL','SDA'];
+const shades=['#bd4825','#283a49','#3069b3','#008375'];
+let order=[0,1,2,3], links=[0,1,2,3], pick=null;
+function note(message,error=false){
+  el('guide').textContent=message;
+  el('guide').classList.toggle('bad',error);
+}
+function lines(){
+  const svg=el('leads');
+  svg.replaceChildren();
+  const rect=svg.getBoundingClientRect();
+  links.forEach((to,from)=>{
+    if(to===null)return;
+    const p=el('left'+from).getBoundingClientRect(),q=el('right'+to).getBoundingClientRect();
+    const x1=p.right-rect.left,y1=p.top+p.height/2-rect.top;
+    const x2=q.left-rect.left,y2=q.top+q.height/2-rect.top, mid=(x1+x2)/2;
+    for(const [color,width] of [['#fffef8',9],[shades[from],4]]){
+      const wire=document.createElementNS('http://www.w3.org/2000/svg','path');
+      wire.setAttribute('d','M'+x1+' '+y1+' C'+mid+' '+y1+' '+mid+' '+y2+' '+x2+' '+y2);
+      wire.setAttribute('fill','none');wire.setAttribute('stroke',color);
+      wire.setAttribute('stroke-width',width);svg.append(wire);
+    }
+  });
+}
+function renderPins(){
+  el('pins').replaceChildren();
+  for(let row=0;row<4;row++){
+    for(const side of ['left','right']){
+      const button=document.createElement('button'),left=side==='left',i=left?row:order[row];
+      button.type='button';button.className='pin';button.id=side+i;button.dataset.side=side;
+      button.textContent=left?esp[i]:oled[i];
+      button.setAttribute('aria-label',(left?'ESP32 ':'OLED ')+button.textContent);
+      button.disabled=powered;
+      const source=left?i:links.indexOf(i);
+      if(source>=0)button.style.setProperty('--pin',shades[source]);
+      if(left && i===pick)button.classList.add('selected');
+      button.onclick=()=>{
+        if(left){
+          pick=pick===i?null:i;
+          note(pick===null?'先选左侧引脚。':'已选 '+esp[i]+'，再选右侧小屏上的目标。');
+        }else{
+          if(pick===null){note('先点左侧 ESP32 引脚，再点小屏引脚。');return;}
+          const old=links.indexOf(i);
+          if(old!==-1)links[old]=null;
+          links[pick]=i;pick=null;
+          note(links.includes(null)?'继续配对。重复选择引脚可以改线。':'四根线都接好了。点击检查，确认无误再模拟上电。');
+        }
+        renderPins();
+        const missing = links.indexOf(null);
+        const next = pick!==null ? 'right'+order[0] : missing<0 ? 'check' : 'left'+missing;
+        el(next).focus({preventScroll:true});
+      };
+      el('pins').append(button);
+    }
+  }
+  el('counter').textContent=links.filter(n=>n!==null).length+' / 4';
+  lines();
+}
+function showExample(){
+  powered=true;links=[0,1,2,3];pick=null;
+  position=0;active=preset[0];stop();hint();
+  el('reset').textContent='开始接线练习';el('check').textContent='检查接线';
+  note('已按正确方式接好。试按 BOOT，或开始练习自己接线。');
+  renderPins();
+}
+el('reset').onclick=()=>{
+  if(!powered){showExample();return;}
+  powered=false;pick=null;links=[null,null,null,null];
+  order=order[0]===0?[1,0,2,3]:[0,1,2,3];
+  stop();hint();el('reset').textContent='看示范';el('check').textContent='检查并模拟上电';
+  note('模拟 USB 已拔下。先点左侧引脚，再点右侧目标。');
+  renderPins();
+};
+el('check').onclick=()=>{
+  if(powered){note('配对正确。3V3 供电，GND 共地，IO22 接时钟，IO21 接数据。');return;}
+  const bad=links.findIndex((to,from)=>to!==null && to!==from);
+  if(bad>=0){
+    el('left'+bad).classList.add('bad');el('right'+links[bad]).classList.add('bad');
+    note('保持断电。'+esp[bad]+' 应接 '+oled[bad]+'。重新选择这两个引脚。',true);return;
+  }
+  if(links.includes(null)){note('还有线没接。请先完成四组配对。',true);return;}
+  showExample();note('接线通过，模拟上电。现在按 BOOT，观察从左到右停稳的七个数字。');
+};
+showExample();
+new ResizeObserver(lines).observe(el('pins'));
+</script>
+</body>
+</html>

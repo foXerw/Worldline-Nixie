@@ -13,6 +13,10 @@
 
 ## 新手从这里开始
 
+**手上还没有零件？** [下载项目 ZIP](https://github.com/foXerw/Worldline-Nixie/archive/refs/heads/main.zip)，解压后用浏览器打开 `docs/practice/lab.html`。点击「世界线跳跃」，试一次自定义读数，再去练四线接法。练习页完全离线，不连接真实设备。
+
+[![离线练习台，左边跳跃和自检，右边模拟接线](docs/practice/lab-preview.png)](docs/practice/start.md#lab)
+
 **[低压练习路线](docs/practice/)**　用同一块 ESP32 先做四个能按键跳跃的版本。下面的练习独立于上面的辉光管电路。第一晚只需开发板、数据线、预焊小屏和四根线。
 
 | 版本 | 动手内容 | 看这里 |
@@ -22,7 +26,7 @@
 | 02 | 用一位红色数码管显示末位，先插后焊 | [引脚表和自检](docs/practice/digit.md#one) |
 | 03 | 从右向左扩到八位，给第二位单独留点 | [八位 LED 版](docs/practice/digit.md#eight) |
 
-[同一份 Arduino 练习程序](firmware/WorldlineTrainer/)支持这四版。电脑端模拟测试已通过，ESP32 工具链编译和实物验证待完成。练习版不接高压部件。
+[同一份 Arduino 练习程序](firmware/WorldlineTrainer/)支持这四版。已通过经典 ESP32 目标编译，以及无屏串口版的 QEMU 启动和交互测试。开发板按键、实物小屏和数码管仍待台架验证。[查看验证条件](firmware/README.md#esp32)。练习版不接高压部件。
 
 ## WL-001 辉光管版资料
 
