@@ -24,11 +24,15 @@
 | 00 | 只接 USB，上传程序，按一次 BOOT | [开发板与串口](docs/practice/start.md#usb) |
 | 01 | 接四根线，让 OLED 显示 1.048596 | [第一单和接线图](docs/practice/start.md) |
 | 02 | 用一位红色数码管显示末位，先插后焊 | [引脚表和自检](docs/practice/digit.md#one) |
-| 03 | 从右向左扩到八位，给第二位单独留点 | [八位 LED 版](docs/practice/digit.md#eight) |
+| 03 | 从右向左扩到八位，给第二位单独留点 | [接线](docs/practice/digit.md#eight) · [桌面版 PCB 和外壳](hardware/v3/) |
 
 [同一份 Arduino 练习程序](firmware/WorldlineTrainer/)支持这四版。已通过经典 ESP32 目标编译，以及无屏串口版的 QEMU 启动和交互测试。开发板按键、实物小屏和数码管仍待台架验证。[查看验证条件](firmware/README.md#esp32)。练习版不接高压部件。
 
 **第一次打板**　[02 单位数码管练习板 · 打板文件、采购清单和焊接手册](hardware/v2/)。仅限 3.3 V，首版尚未实测。建议先通过面包板自检。
+
+**八位桌面版**　[WL-03 制作手册](hardware/v3/)　·　[材料清单](hardware/v3/BOM.csv)　·　[原尺寸纸样](hardware/v3/fit.pdf)。3.3 V 样板，尚未实测。
+
+[![WL-03 桌面版装配示意，透明上盖与跳跃键，省略外置主控和导线](hardware/v3/desktop.png)](hardware/v3/)
 
 ## WL-001 辉光管版资料
 
