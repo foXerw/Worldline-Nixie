@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单管实验台 · WL-001</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1216;color:#e9efee;font:16px/1.65 system-ui,sans-serif;margin:0;--mint:#85e4cf;--amber:#ffb574}main{max-width:1080px;margin:auto;padding:32px 24px}header,nav,.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}header{border-bottom:1px solid #33404a;padding-bottom:18px}small,output,b,.tag{font:600 14px/1.6 ui-monospace,monospace;color:var(--mint)}small{letter-spacing:.12em}h1{font-size:clamp(26px,4vw,38px);margin:28px 0 0}h2{font-size:19px;margin:0 0 14px}p{color:#acbec5;margin:8px 0 18px}.tag{color:var(--amber);border:1px solid #79573c;padding:4px 12px;border-radius:20px}article{display:grid;grid-template-columns:38% 1fr;gap:16px;margin:18px 0}section{background:#141e25;padding:24px;border-radius:18px;border:1px solid #2a3841;min-width:0}.left{text-align:center;background:radial-gradient(ellipse at 50% 35%,#38251d,#141e25 62%)}button{background:#1c2a34;border:1px solid #40505a;color:#deebef;border-radius:9px;padding:8px 15px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:var(--amber);color:#241c17;border-color:var(--amber)}button:hover{border-color:white}button:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:3px}.left nav{justify-content:center}svg{width:100%;height:275px}#digit{font:168px Georgia,serif;fill:none;stroke:#ffac66;stroke-width:2.5;filter:drop-shadow(0 0 6px #ff5400)}#dot{filter:drop-shadow(0 0 7px #ff5400)}input{width:100%;margin:10px 0 16px;accent-color:var(--mint)}.bar{height:15px;border-radius:5px;margin:14px 0 5px;position:relative;background:#313942}.bar i{height:100%;position:absolute;border-radius:4px;background:var(--mint)}#actual{background:var(--amber)}#status{font-size:20px;font-weight:700;color:var(--mint)}#status.bad{color:#ff947c}.rule{border-top:1px solid #364650;padding-top:16px;margin-top:10px}footer{font-size:14px;color:#a1b6bf}#note{font-size:14px}#caption{color:#ffc691}#keypad{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#keypad button{padding:5px 0}#keypad[hidden]{display:none}#calc{font-variant-numeric:tabular-nums}#calc p{margin:6px 0 12px}#limit{color:var(--mint)}#range{color:var(--amber)}@media(max-width:760px){article{grid-template-columns:1fr}main{padding:16px 12px}section{padding:17px}svg{height:195px}body{font-size:15px}}
+</style>
+<main>
+<header><small>WORLDLINE　/　WL-001　·　P1</small><span class="tag">离线模拟　·　无硬件连接</span></header>
+<h1>一支管，为什么要分两种电流？</h1>
+<p>选一个数字，再切到第二管的小数点。比较同样的偏差对两种显示的影响。所有数值仅供推演，不能用作电源设置。</p>
+<article>
+<section class="left">
+<nav><button id="num" aria-pressed="true">V1 数字</button><button id="point" aria-pressed="false">V2 小数点</button></nav>
+<svg viewBox="0 0 300 315" role="img" aria-label="IN-14 电极位置示意，亮度不随模拟电流变化">
+<defs><linearGradient id="g"><stop stop-color="#a7c7d5" stop-opacity=".36"/><stop offset=".13" stop-color="#c9e9ff" stop-opacity=".05"/><stop offset=".82" stop-color="#6e889a" stop-opacity=".07"/><stop offset="1" stop-color="#8eacbe" stop-opacity=".32"/></linearGradient><pattern id="grid" width="11" height="9" patternUnits="userSpaceOnUse"><path d="M0 4.5 5.5 0 11 4.5 5.5 9Z" fill="none" stroke="#92a4b0" stroke-opacity=".22" stroke-width=".6"/></pattern></defs>
+<path d="M72 277V80Q72 36 124 36L141 33L150 12L159 33L176 36Q228 36 228 80V277Z" fill="url(#g)" stroke="#8e9fa7"/>
+<rect x="91" y="64" width="118" height="194" rx="15" fill="url(#grid)"/>
+<path d="M81 192V84Q82 60 95 56M219 211V91" stroke="#dae5ea" stroke-opacity=".5" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text id="digit" text-anchor="middle" x="150" y="216">1</text>
+<circle id="dot" cx="109" cy="228" r="7" fill="#ffac66" opacity="0"/>
+<rect x="62" y="269" width="176" height="26" rx="7" fill="#090f14" stroke="#445762"/><text x="150" y="287" text-anchor="middle" fill="#c9ab85" font-size="12" letter-spacing="3">IN-14</text>
+</svg>
+<div id="caption"></div><div id="keypad"></div>
+<p id="note"></p>
+</section>
+<section id="calc">
+<div class="row"><h2>电流区间推演</h2><button id="reset">重置</button></div>
+<p>取资料范围中点作为假设目标。调节总偏差和被其他电极分走的电流上界，观察最坏范围。</p>
+<label class="row" for="err">调节总偏差<output id="errVal"></output></label>
+<input id="err" type="range" min="0" max="300" step="5" value="100">
+<label class="row" for="leak">分流上界<output id="leakVal"></output></label>
+<input id="leak" type="range" min="0" max="300" step="5" value="0">
+<div class="rule"><div class="row">资料范围<b id="limit"></b></div><div class="bar"><i id="ref"></i></div></div>
+<div class="row">推演范围<b id="range"></b></div><div class="bar"><i id="actual"></i></div>
+<p id="scale"></p>
+<div id="status" aria-live="polite"></div><p id="reason"></p>
+</section>
+</article>
+<section><h2>试一试</h2>把偏差设为 ±220 µA，分流设为 0。先看 V1，再切到 V2。数字仍在资料范围内，而小数点已越界。然后把偏差降到 ±100 µA，分流升到 120 µA，看看哪一端先超出范围。</section>
+<footer><p>图形只表示电极选择，点位、字形和亮度须以样管为准。推演假设总电流偏差对称，分流为零到设定上界。这里没有计算起辉、温升、限流级压差或故障应力。第二管的其他阴极未连接，分流滑块只模拟假设的寄生损失。</p></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+let point=false,digit=1;
+const ma=x=>(x/1000).toFixed(3);
+function interval(id,l,h,start){
+  el(id).style.left=(l-start)/10+'%';
+  el(id).style.width=(h-l)/10+'%';
+}
+function draw(){
+  el('digit').textContent=point?'':digit;
+  el('dot').setAttribute('opacity',point?'1':'0');
+  el('keypad').hidden=point;
+  for (const b of el('keypad').children)b.setAttribute('aria-pressed',String(+b.textContent===digit));
+  el('point').setAttribute('aria-pressed',String(point));
+  el('num').setAttribute('aria-pressed',String(!point));
+  el('caption').textContent=point?'V2　·　PL　·　2 脚　·　D11':'V1　·　K'+digit+'　·　'+(digit===0?12:digit+2)+' 脚　·　D'+(digit||10);
+  el('note').textContent=point?'第二管只引出点阴极，不能选择数字。':'点击数字，核对 IN-14 阴极脚号和测试板灯号。';
+  const e=+el('err').value,b=+el('leak').value;
+  const mid=point?500:2750,span=point?200:250;
+  const start=Math.max(0,mid-650),lo=mid-e-b,hi=mid+e;
+  el('errVal').textContent='±'+e+' µA';
+  el('leakVal').textContent=b+' µA';
+  el('limit').textContent=ma(mid-span)+' – '+ma(mid+span)+' mA';
+  el('range').textContent=ma(Math.max(0,lo))+' – '+ma(hi)+' mA';
+  interval('ref',mid-span,mid+span,start);
+  interval('actual',Math.max(0,lo),hi,start);
+  el('scale').textContent='两条刻度相同，目标 '+ma(mid)+' mA。';
+  const margin=span-e-b;
+  el('status').classList.toggle('bad',margin<0);
+  el('status').textContent=margin<0?'超出资料范围':margin===0?'刚好到达边界':'区间内还剩 '+margin+' µA 余量';
+  el('reason').textContent='下界扣除偏差和分流，上界只加偏差。'+(lo<0?'分流假设超过可用电流，按灭灯显示下界。':'')+(margin>=0?'落入区间不代表实物安全。':'');
+}
+for(let i=0;i<10;i++){
+ const btn=document.createElement('button');btn.textContent=i;btn.onclick=()=>{digit=i;draw()};el('keypad').append(btn);
+}
+el('num').onclick=()=>{point=false;draw()};
+el('point').onclick=()=>{point=true;draw()};
+el('reset').onclick=()=>{point=false;digit=1;el('err').value=100;el('leak').value=0;draw()};
+el('err').oninput=el('leak').oninput=draw;draw();
+</script>
+</html>
