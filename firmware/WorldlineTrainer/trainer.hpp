@@ -40,13 +40,28 @@ class Device {
     Mode mode_ = Mode::Jump;
     unsigned index_ = 0;
     std::uint32_t start_ = 0;
+    std::array<char, 8> custom_{};
+
+    std::string_view target() const {
+        if (custom_[0]) return {custom_.data(), custom_.size()};
+        return targets[index_];
+    }
 public:
     bool busy() const { return mode_ != Mode::Idle; }
 
     void begin(std::uint32_t now) {
         index_ = 0;
+        custom_[0] = 0;
         start_ = now;
         mode_ = Mode::Jump;
+    }
+
+    bool setTarget(std::string_view text, std::uint32_t now) {
+        if (busy() || wl::worldline(text)[1] == 0) return false;
+        text.copy(custom_.data(), custom_.size());
+        start_ = now;
+        mode_ = Mode::Jump;
+        return true;
     }
 
     void request(char command, std::uint32_t now) {
@@ -54,7 +69,8 @@ public:
         if (command == 't') {
             mode_ = Mode::Test;
         } else if (command == 'j') {
-            index_ = (index_ + 1) % (sizeof(targets) / sizeof(targets[0]));
+            index_ = custom_[0] ? 0 : (index_ + 1) % (sizeof(targets) / sizeof(targets[0]));
+            custom_[0] = 0;
             mode_ = Mode::Jump;
         } else return;
         start_ = now;
@@ -71,9 +87,9 @@ public:
             if (step < 13) return wl::worldline("1.234567");
         }
         if (mode_ == Mode::Jump && elapsed < wl::last_stop_ms)
-            return wl::jump(targets[index_], elapsed, start_ ^ 0x1048596u);
+            return wl::jump(target(), elapsed, start_ ^ 0x1048596u);
         mode_ = Mode::Idle;
-        return wl::worldline(targets[index_]);
+        return wl::worldline(target());
     }
 };
 }  // namespace trainer

@@ -6,6 +6,13 @@ void run_ms(unsigned ms) {
     for (unsigned n = 0; n < ms; n += 5) loop();
 }
 
+void type_serial(std::string_view text) {
+    for (char c : text) {
+        Serial.command = c;
+        run_ms(5);
+    }
+}
+
 int main() {
     using Bytes = std::array<std::uint8_t, 8>;
     constexpr Bytes home{0x06, 0x80, 0x3f, 0x66, 0x7f, 0x6d, 0x6f, 0x7d};
@@ -28,6 +35,9 @@ int main() {
         Wire.responding = addr;
         hasScreen = oled::begin();
         assert(hasScreen && oled::address == addr);
+        type_serial("s");
+        assert(Serial.log.find(addr == 0x3c ? "OLED found: 0x3C" : "OLED found: 0x3D")
+               != std::string::npos);
         writeDisplay(wl::worldline("1.048596"));
         assert(Wire.frame.size() == 1024 && latched == home);
         for (int y = 0; y < 64; ++y) {
@@ -51,7 +61,25 @@ int main() {
     run_ms(1000);
     assert((latched == Bytes{0x06, 0x80, 0x5b, 0x4f, 0x66, 0x6d, 0x7d, 0x07}));
     run_ms(1500); assert(latched == home);
+    type_serial("0.012345\r\n");
+    run_ms(1900);
+    constexpr Bytes custom{0x3f, 0x80, 0x3f, 0x06, 0x5b, 0x4f, 0x66, 0x6d};
+    assert(latched == custom);
+    type_serial("t"); run_ms(10500);
+    assert(latched == custom && !device.busy());
+    for (auto bad : {"0.0123456", "1.12", "8,123456", "-.123456", "a.123456", "6.00000x"}) {
+        Serial.log.clear();
+        type_serial(bad); type_serial("\n");
+        assert(!device.busy() && latched == custom);
+        assert(Serial.log.find("INVALID") != std::string::npos);
+    }
+    type_serial("j"); run_ms(1750); assert(latched == home);
+    // Custom lines without a terminator are evaluated only after 600 ms of silence.
+    fakeTime = UINT32_MAX - 350;
+    type_serial("0.012345"); run_ms(490); assert(!device.busy());
+    run_ms(200); assert(device.busy());
+    run_ms(1800); assert(latched == custom);
     fakeTime = UINT32_MAX - 500;
     device.begin(fakeTime); run_ms(1900); assert(!device.busy() && latched == home);
-    std::cout << "PASS   USB, both keys, two OLED addresses, I2C fallback, V8, V1-V8, self-test, millis rollover\n";
+    std::cout << "PASS   USB, both keys, two OLED addresses, I2C fallback, V8, V1-V8, self-test, serial input, millis rollover\n";
 }

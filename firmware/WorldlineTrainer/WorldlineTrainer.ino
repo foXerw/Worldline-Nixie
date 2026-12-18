@@ -14,6 +14,21 @@ trainer::Button button;
 bool hasScreen = false;
 wl::Frame previous{};
 
+void printFrame(const wl::Frame& frame) {
+    for (auto pin : frame)
+        Serial.print(pin == 2 ? '.' : pin == 0 ? ' ' : char('0' + (pin - 2) % 10));
+    Serial.println();
+}
+
+void printStatus() {
+    if (!hasScreen) Serial.println("No OLED. Serial and LED mode.");
+    else Serial.println(oled::address == 0x3c ? "OLED found: 0x3C" : "OLED found: 0x3D");
+    if (!device.busy()) {
+        printFrame(previous);
+        Serial.println("READY");
+    }
+}
+
 void writeDisplay(const wl::Frame& frame) {
     // First byte goes to the far left after 8 bytes. A lone chip keeps V8.
     digitalWrite(latchPin, LOW);
@@ -32,9 +47,46 @@ void writeDisplay(const wl::Frame& frame) {
         hasScreen = false;
         Serial.println("I2C error. Unplug USB before checking wires.");
     }
-    for (auto pin : frame)
-        Serial.print(pin == 2 ? '.' : pin == 0 ? ' ' : char('0' + (pin - 2) % 10));
-    Serial.println();
+    printFrame(frame);
+}
+
+// One-letter commands work immediately. Keep a bounded, whole line for
+// a custom target. A ninth byte invalidates the line, never truncate it.
+void readCommand(std::uint32_t now) {
+    static char line[8];
+    static unsigned length = 0;
+    static std::uint32_t lastByte = 0;
+    if (device.busy()) {
+        length = 0;
+        while (Serial.available() > 0) Serial.read();
+        return;
+    }
+
+    if (Serial.available() > 0) {
+        const char c = char(Serial.read());
+        if (!length && (c == 'j' || c == 't')) {
+            device.request(c, now);
+            return;
+        }
+        if (!length && c == 's') {
+            printStatus();
+            return;
+        }
+        if (c != '\n' && c != '\r') {
+            if (length < sizeof(line)) line[length] = c;
+            if (length <= sizeof(line)) ++length;
+            lastByte = now;
+            return;
+        }
+    } else if (now - lastByte < 600) {
+        return;
+    }
+    if (!length) return;
+    if (length != sizeof(line) || !device.setTarget({line, sizeof(line)}, now)) {
+        Serial.println("INVALID: use one digit, a dot and six digits, e.g. 0.012345");
+        printStatus();
+    }
+    length = 0;
 }
 
 void setup() {
@@ -48,8 +100,8 @@ void setup() {
     pinMode(buttonPin, INPUT_PULLUP);
     delay(120);
     hasScreen = oled::begin();
-    Serial.println(hasScreen ? "OLED found" : "No OLED. Serial and LED mode.");
-    Serial.println("j = jump, t = test. Wait for READY.");
+    printStatus();
+    Serial.println("j = jump, t = test, s = status, or send 0.012345. Wait for READY.");
     device.begin(millis());
 }
 
@@ -57,7 +109,7 @@ void loop() {
     const std::uint32_t now = millis();
     const bool pressed = digitalRead(bootPin) == LOW || digitalRead(buttonPin) == LOW;
     if (button.update(pressed, now)) device.request('j', now);
-    if (Serial.available()) device.request(char(Serial.read()), now);
+    readCommand(now);
 
     const bool wasBusy = device.busy();
     const auto frame = device.frame(now);
