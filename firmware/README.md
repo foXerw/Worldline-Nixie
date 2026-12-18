@@ -1,4 +1,8 @@
-# 桌面验证　世界线跳跃
+# 世界线跳跃
+
+[低压练习 00–03](../docs/practice/)使用 [WorldlineTrainer](WorldlineTrainer/) 中的程序。桌面和练习版共用一份 [display.hpp](WorldlineTrainer/display.hpp)，外层同名头文件只转发包含路径。
+
+## 桌面演示
 
 这个 C++17 模块只生成八个位置应选通的阴极脚号。用电脑终端就能看数字依次停稳，不需要电路板。代码没有 GPIO、高压使能或烧录功能。
 
@@ -26,3 +30,15 @@ c++ -std=c++17 -Wall -Wextra -Werror -pthread firmware/demo.cpp -o build/worldli
 c++ -std=c++17 -Wall -Wextra -Werror tests/display.cpp -o build/test-display
 ./build/test-display
 ```
+
+## 练习版模拟测试
+
+以下命令把实际的 Arduino 草图和测试用的 GPIO、串口、Wire 替身一起编译到电脑上。覆盖按钮防抖、计时回绕、OLED 两个地址、无屏或掉线时的行为、位置顺序和自检。此测试不能验证开发板工具链、真实的信号时序、亮度、接触或供电。
+
+```sh
+mkdir -p build
+c++ -std=c++17 -Wall -Wextra -Werror -Itests/trainer_stubs tests/trainer.cpp -o build/test-trainer
+./build/test-trainer
+```
+
+实际设备按[上传说明](../docs/practice/start.md)操作。开发环境已装 Arduino CLI 和 Espressif 3.x 开发板包时，也可以在仓库根目录运行 `arduino-cli compile --fqbn esp32:esp32:esp32 firmware/WorldlineTrainer`。测试替身只用于电脑，不要复制到开发板草图目录。
