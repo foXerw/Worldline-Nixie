@@ -34,6 +34,8 @@
 
 [![WL-03 桌面版装配示意，透明上盖与跳跃键，省略外置主控和导线](hardware/v3/desktop.png)](hardware/v3/)
 
+**V3.5 嘉立创半成品版**　[独立工程与文件下载](hardware/v3.5/)　·　[下单图解](hardware/v3.5/order.md)　·　[焊接和分步验收](hardware/v3.5/assembly.md)。工厂贴 62 件，自己焊 219 点。保留原 V3 全手焊版，两个版本任选一个。
+
 ## WL-001 辉光管版资料
 
 **不用接电也能练**　[单管实验台与开关选型研究](hardware/driver/study/)。下载离线页面，比较数字管和小数点的电流余量。
