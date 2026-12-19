@@ -47,6 +47,7 @@
 | 每只管子怎样接线 | [单页原理图 PDF](docs/WL-001-D.pdf)　·　[整机分工与验证次序](docs/design.md) |
 | 真管下板和整机如何对接 | [驱动下板 P0、限流评估与装配分层图](hardware/driver/)　·　[整机空间模型 STEP](hardware/driver/stack.step) |
 | 集成驱动能否减少焊接 | [HV5530 等器件比较、封装冲突与 96 位模拟](hardware/driver/integrated/) |
+| 专用驱动与嘉立创代贴 | [P3 传统译码、单管模块与 V3 部分代贴评估](hardware/driver/modules/) · [询单草稿](hardware/driver/modules/inquiry.md) |
 | 近看 PCB 和玻璃外形 | [正反面图解与 KiCad 9 工程](hardware/display/)　·　[装配模型 STEP](docs/WL-001-D.step) |
 | 没有实物，想先看数字跳动 | [电脑终端演示和显示逻辑](firmware/) |
 | 第一次动手焊接 | [手册草案 01 · 方向、纸样与断电检查](docs/assembly.md) |

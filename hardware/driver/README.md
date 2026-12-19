@@ -1,5 +1,7 @@
 # WL-001-K　真管驱动下板与防护空间 · P0
 
+[P3 专用驱动与模块化研究](modules/)　·　[低压 V3 部分代贴评估](modules/V3-study-only.csv)
+
 [P2 集成驱动评估与 96 位映射](integrated/)　·　HV5530 标准封装未通过 P0 间距检查。
 
 [P1 选型与单管验证](study/)　·　[离线电流练习](study/lab.html)　·　[专业测试记录模板](study/blank.csv)

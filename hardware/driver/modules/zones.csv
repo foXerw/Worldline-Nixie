@@ -1,0 +1,9 @@
+zone,position,center_mm,role,P0_contacts,P0_analog_channels,BCD_model,exixe_field_index,demo
+M1,V1,20,digit,11,10,0001,1,1
+M1,V2,48,point,2,1,separate,11,.
+M2,V3,76,digit,11,10,0000,10,0
+M2,V4,104,digit,11,10,0100,4,4
+M3,V5,132,digit,11,10,1000,8,8
+M3,V6,160,digit,11,10,0101,5,5
+M4,V7,188,digit,11,10,1001,9,9
+M4,V8,216,digit,11,10,0110,6,6
