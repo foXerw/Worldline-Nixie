@@ -1,0 +1,3720 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(net 0 "")
+	(net 1 "LV+")
+	(net 2 "LV-")
+	(net 3 "SEC-")
+	(net 4 "SEC+")
+	(net 5 "PGM")
+	(net 6 "CIN")
+	(net 7 "CRET")
+	(net 8 "HV")
+	(net 9 "DIV0")
+	(net 10 "DIV1")
+	(net 11 "DIV2")
+	(net 12 "VS")
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "013b6896-b76a-4aa3-bbdf-43836560277a")
+		(at 91 103)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J1"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "83996ebb-3b55-4b16-a658-800230b67d7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "LV+"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "e706765e-5ec3-460f-8463-1ee0c13f6f1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87103727-1f75-47bb-8b77-b1ab440e4425")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea19a754-227c-4d1a-b5b4-2b68c580d2da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0588354f-8cdd-489c-922f-79c34dcc77b9")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "44404b76-8fa8-43a8-ad1a-e1f7047b5792")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7596c680-dbfc-45fb-9290-9e66ef10c9c8")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6881314f-37e9-4755-a309-9e86b7437886")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2981db77-b792-4073-9787-ff8ac5e4ca8d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "28d47af3-733d-4b2e-81dd-41169a3060cb")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 1 "LV+")
+			(uuid "cc5724af-8c28-4266-8cfb-a53b25f7b723")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "178cba70-2a5d-46b9-baf8-c68ea86096b9")
+		(at 212 94)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J9"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "f5471b75-a64e-4e67-ba93-64606a9585b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CRET"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "2ed87514-0b20-423e-8ba0-9705d7f7857b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddc6199c-b726-4bb4-a45b-3def8bd62c9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df1d7485-996a-44bf-8432-a18583fcd083")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "020a210d-a9ad-451a-9746-b8816cd11887")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "98cab17d-2e64-4787-a0d3-09723c146c80")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bc28ca1f-8d37-40c5-a9a9-acc9d5ebac8e")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a72e5c11-98e0-42eb-8cff-fd6ea44ec0d0")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "8d696aaa-f690-4a6f-9780-a884b25fdc44")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2758bc66-a172-4a3d-8eef-943616c7a4bb")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 7 "CRET")
+			(uuid "92945189-3914-4a4a-9009-518b0170cef3")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "27f27efa-de98-42d7-8094-e995bc3245c9")
+		(at 65 103)
+		(descr "Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M3")
+		(property "Reference" "H3"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d523d3f4-eb87-4e3b-980a-79c48d2aab4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "4ce758bb-b3a5-43f5-9742-3d4ff594f4e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6743ad26-fe59-4826-9206-eb8b64eae714")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8482d45-fa3b-4c39-9c45-adb6aab730e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "11d41e83-f09f-4fbd-9005-64d4832f27f6")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "2c17b07b-234d-46c3-a3ed-fd648985f8ba")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2aa0a376-b4a6-4c60-9591-d88d1e088f86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ae8c9311-807b-4356-8ac6-162ef61b8949")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Review:SKM15A-12"
+		(layer "F.Cu")
+		(uuid "3a54b0aa-ead9-48de-9273-757098d6772a")
+		(at 87.7 84.9)
+		(property "Reference" "PS1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "50f70788-f4ae-4c52-9ad4-f4fe4738046e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SKM15A-12"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "271beb58-785c-41eb-b93c-4997d4d833f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fded838-4783-414f-886c-290498d69057")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b153ab88-643d-4574-b7df-afbedea3985b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole)
+		(pad "1" thru_hole rect
+			(at 2.54 10.16)
+			(size 2.1 2.1)
+			(drill 1.35)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 1 "LV+")
+			(thermal_bridge_angle 45)
+			(uuid "064f0e12-693f-4fcd-834b-b1e2f9cd26b0")
+		)
+		(pad "2" thru_hole circle
+			(at -2.54 10.16)
+			(size 2.1 2.1)
+			(drill 1.35)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "LV-")
+			(uuid "751a1784-972c-4874-8d08-5b90c6a8f011")
+		)
+		(pad "3" thru_hole circle
+			(at -10.160001 10.16)
+			(size 2.1 2.1)
+			(drill 1.35)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "01e6e023-8271-4876-9105-bf328ff8fdab")
+		)
+		(pad "4" thru_hole circle
+			(at -10.160001 -10.16)
+			(size 2.1 2.1)
+			(drill 1.35)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 3 "SEC-")
+			(uuid "77aed723-5ebb-4c47-aafb-43a4f53d86ab")
+		)
+		(pad "5" thru_hole circle
+			(at 0 -10.16)
+			(size 2.1 2.1)
+			(drill 1.35)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "f87ac73f-e92c-4ca3-a752-cbd2ed6a3ed3")
+		)
+		(pad "6" thru_hole circle
+			(at 10.16 -10.16)
+			(size 2.1 2.1)
+			(drill 1.35)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 4 "SEC+")
+			(uuid "3960d477-5926-426a-8fb0-b37d935ea38a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Review:C03"
+		(layer "F.Cu")
+		(uuid "3b620ffb-dd4e-4cd1-8af9-9c850f21e894")
+		(at 193.13 87.57)
+		(property "Reference" "PS2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ed209d3f-45f4-46bc-a7b4-8cf96bffbb8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "C03"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e4d6717-c055-4bc5-8960-be920223c8ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afdef8fb-0cc2-4d38-be87-0f1b89077827")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63bead7a-66ca-4eef-b46f-3affb00dafe1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 2.08 2.08)
+			(drill 1.32)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 6 "CIN")
+			(thermal_bridge_angle 45)
+			(uuid "7a7b37c1-9c49-4f16-bdc3-192ce8e8c80d")
+		)
+		(pad "2" thru_hole circle
+			(at 0 12.7)
+			(size 2.08 2.08)
+			(drill 1.32)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 7 "CRET")
+			(uuid "8f5e0ba4-4715-447c-a0f1-be34ad58a78e")
+		)
+		(pad "3" thru_hole circle
+			(at -2.54 -6.35)
+			(size 2.08 2.08)
+			(drill 1.32)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 5 "PGM")
+			(uuid "0b98b7e7-b545-4eb4-84e4-1976e6b22567")
+		)
+		(pad "4" thru_hole circle
+			(at -17.78 -6.35)
+			(size 2.08 2.08)
+			(drill 1.32)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 8 "HV")
+			(uuid "ef70acd3-24dd-4fec-bda4-36351c4e9eb9")
+		)
+		(pad "5" thru_hole circle
+			(at 8.889999 2.54)
+			(size 2.08 2.08)
+			(drill 1.32)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 7 "CRET")
+			(uuid "59fef2bb-c0e9-4762-9a56-a571202c6b64")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "4c4a93b8-73a0-4a37-869c-dda61af592a0")
+		(at 164 100.27)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J11"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "1d1e5caa-d906-4e11-aac1-1771fdcb6b23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CRET"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "5f59b0b0-fa3a-4068-88c2-fb01a95e166d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91192332-00d3-4aa7-a216-7486c6563be8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b4a83f3-e661-43bf-b733-05651b36c678")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "00c8a96a-a699-45f9-a8c6-36a8895274c7")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "138f4849-4aa9-40ce-b946-62316aaef716")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5933e6cd-726a-4085-8cc2-8b8795316133")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f5617cb8-2c54-422c-94d6-0f59353f3f3b")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "cf2d391a-4200-490a-a704-910d94cd4c92")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e1271b94-61c0-4f32-a5bd-7c51c9e2107d")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 7 "CRET")
+			(uuid "4931695d-dcfb-4f17-81a5-c6a298f46653")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Fiducial_1mm_Mask2mm"
+		(layer "F.Cu")
+		(uuid "4f5499f9-b907-4cec-9686-e814fe2d9625")
+		(at 210 65)
+		(descr "Circular Fiducial, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID2"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "415a2f9c-9564-475c-bf76-2364c6a0d994")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial_1mm_Mask2mm"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "0044f057-1abd-4682-bf33-ad1cfcc04300")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8a3f8e2-6173-4737-b308-62b77dcf103a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9aa5d1bf-b811-4cc8-979b-c3f323082a84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "a658efc7-3ef1-40ee-b0e7-baa872049377")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d2dde50c-d2e2-418a-a41c-c5f82fc4814e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "102528ea-40fa-4024-a9d9-b4d69e04b8cd")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(uuid "78227b1c-f9a0-49bb-b418-d646f563255c")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "4ff8f22b-c0fc-488b-b9e6-7bd8611062ad")
+		(at 112 93)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J12"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "b02cec39-cd9d-4826-880b-1667e9465c20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "VS"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "cdbf6254-dead-4030-95d4-ae0d24607928")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a19374d6-c06f-4be9-951c-4d9f4d28b6a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08ac38c3-9983-4091-bf0c-1e0d38ca80fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2feda73b-dd7b-433c-bea4-518622de78ea")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ca2ea562-88c4-41e8-af69-d783bf0f9d9a")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "37dbe8df-0581-4e5a-9d20-77b5f3c18aa5")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "51a34cdc-40b7-4d3f-b531-64b49ffbbc09")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "25bf1692-c6e0-4bcd-bf4e-9e972d6d210e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "bc73efef-597e-4b88-9418-ba1fa83ed379")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 12 "VS")
+			(uuid "e0e89025-4766-4fc2-b12b-c9cbead83f96")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "64f3eee7-3bb0-48e0-823a-7918f2cca5ec")
+		(at 84 103)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J2"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "1bdd5224-92ab-4b5f-a629-ec5a69be0362")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "LV-"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "5b81a95b-8f44-463f-ad17-7647963c8e73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5d844a6-83ec-42af-b0c8-46842025311a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91e2c0d2-09ba-4fc4-a5aa-4b8f9f7fb78e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8ef8e3ab-9746-4fb5-91f5-9bf75d684aea")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7b8d72ec-56d1-4536-88dd-da67dca24f54")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4a91e664-2eea-4bd6-bf33-0e56ba9ed165")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "430c42cc-85c1-44e0-8f69-df68e7ec422c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "bfbbd28b-c145-479f-81d0-3d5f44aeadba")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "fcb872f8-f75f-4b43-9a4d-70a014821224")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 2 "LV-")
+			(uuid "4247654e-4157-4346-a265-214ca00c26b0")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "680266d2-8205-4f76-b47c-8b95561d06d5")
+		(at 191 67)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J7"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "71d83de7-a825-472b-95f9-b035304ade71")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PGM"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "f22c414f-ac2d-4183-9437-5eb2aff46761")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "288a2d84-9d64-4b54-96fd-ba8f4766c635")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "854f4793-f8dd-4f63-9579-f0e22ca737df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7b00a709-7534-4a34-a68d-12e72abea8ca")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9e2f8a41-9530-47e9-8f93-cb5e7977e2e7")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d570a989-a509-4034-bcfc-aa4fc5e28807")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "619e45e8-9c42-41dc-8ed6-335b2bca5d1a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "71618289-40c5-4e99-97e0-da08f5c12d77")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "dc3af842-152a-40fa-b19e-299270c08b9a")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 5 "PGM")
+			(uuid "e59218e3-1e6e-4a6d-ad00-f0e3ec3ea439")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "6b174252-3aec-4880-84f1-f381b260fd32")
+		(at 217 65)
+		(descr "Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M3")
+		(property "Reference" "H2"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c0328daa-4514-4793-9c80-f1ba386815d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "91217ec7-b0d4-4960-9f4b-a350651eea0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4dc6efa0-c355-46cc-b974-1b22b0546f3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a046a72-050c-4ec0-bcc7-d7ee7c059edc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "dafbd6fe-7ea2-4dcc-b9f4-f9ebfe065e11")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f0d3f6eb-dd31-421e-af9c-34ccd9db7321")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "56f4f556-7280-4b5e-ba7b-fd1d423b43d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "1d445afd-30ab-4ebd-a06d-a774f9258445")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "70e455b8-9e4d-4138-b156-530f2ad94068")
+		(at 212 83)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J8"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "3f608e7f-1ce7-4a10-8d58-889cb3246a05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "CIN"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "decf62ef-3c34-4828-b933-21216ab51381")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e639563-6b7a-4b58-bd40-9cb06b33ea83")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aa72837-58cf-42fb-9d71-6f0600f9c2a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2ab8da64-4190-4110-9013-7a4f4b98b1dd")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "67174580-0788-40f0-b10c-62d153278442")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f3dcb600-9839-439d-8620-6e5f766aadbf")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c8ead40c-038e-4928-921c-a22f116b675e")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "305ca751-9c47-4c49-9c28-518ebbc0403d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b9e4b31a-5f17-42c1-af6f-31c7c4d3b70f")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 6 "CIN")
+			(uuid "55997e4f-b5bb-4aae-9ce5-24aa4a5842b1")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "711eb57b-ce8d-4914-aaa6-59e8945caf0d")
+		(at 217 103)
+		(descr "Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M3")
+		(property "Reference" "H4"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3907e382-5c58-49ad-8689-ba6820eff83f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "65354ed6-14dc-49cd-9a34-9d40ad2d1e8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14b22ee6-7ff0-4403-b47a-a1f3b55367c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f48d9fc6-6c2d-4cd4-bf66-e476527d4c66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "825eead9-6fdb-4cc1-a4bc-ef38a0d2a257")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "fc5e930e-5447-4e36-b076-435e9c2f726b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "716e1954-1cd6-4cb2-b2c4-848198e842fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "4985a0bf-5f6b-46b8-aef6-35b032727ae0")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "R_1206_3216Metric"
+		(layer "F.Cu")
+		(uuid "7af961d0-ebfc-4b58-9130-2a4977bf3342")
+		(at 126 81.22)
+		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R4"
+			(at 0 -1.83 0)
+			(layer "F.SilkS")
+			(uuid "8777f2d4-61bc-4d80-893d-edc7f48915e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 0 1.83 0)
+			(layer "F.Fab")
+			(uuid "075eabc3-5bcf-4d35-9a7d-f5f692aee04a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a22895ff-f2e8-43ab-a837-f1b2a456d3f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a9b8d43-f69a-447e-aff8-6a308481c041")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(fp_line
+			(start -0.727064 -0.91)
+			(end 0.727064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ddeb4b0f-2956-4b01-b6f4-a86e6eaecb36")
+		)
+		(fp_line
+			(start -0.727064 0.91)
+			(end 0.727064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6bff8084-f446-4204-8380-c91f8d33aa44")
+		)
+		(fp_line
+			(start -2.28 -1.13)
+			(end 2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6dcf0452-ab1e-4680-90fc-aaf90cb2c514")
+		)
+		(fp_line
+			(start -2.28 1.13)
+			(end -2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "af673650-39fc-4424-978e-c0edd4c5b1fe")
+		)
+		(fp_line
+			(start 2.28 -1.13)
+			(end 2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "91f1a638-5289-419a-838e-b5a472c9fe13")
+		)
+		(fp_line
+			(start 2.28 1.13)
+			(end -2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d4cfe37b-f338-49e7-aa47-bfffba79c883")
+		)
+		(fp_line
+			(start -1.6 -0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "413ef99c-85bd-4cf4-8599-fb21bcab51c3")
+		)
+		(fp_line
+			(start -1.6 0.8)
+			(end -1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5ae89ca4-eb62-47c7-89bb-1f8768b30a3d")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "71e81980-b96e-46ac-9f7e-740f62d96a9f")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3fbcdb11-96b4-4b96-9c7c-f847c3dd5147")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "8d4ede80-0e89-46d4-8756-ffd05bd4adb5")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 12 "VS")
+			(uuid "a0369f36-833b-49d4-a94c-662e122fb181")
+		)
+		(pad "2" smd roundrect
+			(at 1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 11 "DIV2")
+			(uuid "1a8a2a54-a10d-4ba7-9797-1786df092fd5")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "R_1206_3216Metric"
+		(layer "F.Cu")
+		(uuid "8dd42e0b-4def-44ac-abbd-1a73e03b96a4")
+		(at 156 81.22)
+		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R1"
+			(at 0 -1.83 0)
+			(layer "F.SilkS")
+			(uuid "01026157-09d7-452f-8215-0ef5edec7b61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 0 1.83 0)
+			(layer "F.Fab")
+			(uuid "4fdbef78-6ff7-4d6e-8a4c-10ca0cc22d06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0032ef92-6f60-4c52-b3c3-be54a568fc73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ed203d0-f101-4bf5-ab9f-e5247706d81e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(fp_line
+			(start -0.727064 -0.91)
+			(end 0.727064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "51ba3745-34b4-49a4-be61-5f39a8f3f339")
+		)
+		(fp_line
+			(start -0.727064 0.91)
+			(end 0.727064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c1a89483-26a5-46bd-89b7-dc3b7727bf48")
+		)
+		(fp_line
+			(start -2.28 -1.13)
+			(end 2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ab7680f8-b4b2-41f4-a328-e62100fb367d")
+		)
+		(fp_line
+			(start -2.28 1.13)
+			(end -2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3b7e00f0-3c7d-41d3-b748-0afef957d012")
+		)
+		(fp_line
+			(start 2.28 -1.13)
+			(end 2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3df5a64d-fb22-4fb4-9507-855ea0e93d2c")
+		)
+		(fp_line
+			(start 2.28 1.13)
+			(end -2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1062c87a-a2eb-4b56-9a80-ea21d2c9578f")
+		)
+		(fp_line
+			(start -1.6 -0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ee90c5f0-354d-48a8-9e2d-c065bb9b0cd7")
+		)
+		(fp_line
+			(start -1.6 0.8)
+			(end -1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "db0f7635-ccaa-46be-b358-9cea37cf0187")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1ffc42a2-e95f-4118-a392-1a092181f998")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a5dfc6ca-2baa-4ba1-9f7a-20cabed5648d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2566353a-0c9d-4640-befb-9ac7da7945a7")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 9 "DIV0")
+			(uuid "92eae187-0efb-4a56-af8b-19ccd807005a")
+		)
+		(pad "2" smd roundrect
+			(at 1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 8 "HV")
+			(uuid "a4b5e557-9859-4109-af02-859b706d0178")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "R_1206_3216Metric"
+		(layer "F.Cu")
+		(uuid "8f7b0bfb-96d8-4de7-84d8-0b2101e26a02")
+		(at 120 93)
+		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R5"
+			(at 0 -1.83 0)
+			(layer "F.SilkS")
+			(uuid "44816de0-80df-4eea-9554-2cc552ffdc6c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "48.7k"
+			(at 0 1.83 0)
+			(layer "F.Fab")
+			(uuid "139ae165-68de-4f90-8e9b-a8d88b9df1c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d650921e-19a8-4b4b-bd84-3a924358fe41")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d7b35f5-ff1a-4930-aa27-9218224e51d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(fp_line
+			(start -0.727064 -0.91)
+			(end 0.727064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "59a69f9e-1b95-4ec1-a7c0-f0f847068ab4")
+		)
+		(fp_line
+			(start -0.727064 0.91)
+			(end 0.727064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "96ec3785-476b-4ecc-ac89-4f9893b5d200")
+		)
+		(fp_line
+			(start -2.28 -1.13)
+			(end 2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "16c6c10f-3960-4c1a-a82f-665b71bbc936")
+		)
+		(fp_line
+			(start -2.28 1.13)
+			(end -2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "93570358-4505-4613-9227-5bd8bd025fed")
+		)
+		(fp_line
+			(start 2.28 -1.13)
+			(end 2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7a2ddcb7-d990-44d7-ac45-a331299abf93")
+		)
+		(fp_line
+			(start 2.28 1.13)
+			(end -2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4a3f0fd4-3102-4ed8-8af8-9c26b1a42eed")
+		)
+		(fp_line
+			(start -1.6 -0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b7bd0fab-3201-479c-bcbc-6d62be5ad68c")
+		)
+		(fp_line
+			(start -1.6 0.8)
+			(end -1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ca72fd2e-cc19-45d2-b3d9-83de708f92a1")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f0e839cf-522a-4d8b-a807-10a16b0ba471")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f493a3a2-5074-4301-8878-2885b2e46303")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "78beee49-086c-4f4b-8592-6cf4d17f622d")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 12 "VS")
+			(uuid "5d6ce027-56a8-4833-a7df-32cc2e6ba1f6")
+		)
+		(pad "2" smd roundrect
+			(at 1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 7 "CRET")
+			(uuid "c39a1fb0-5da7-4361-b0b8-45546c05252b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "MountingHole_3.2mm_M3"
+		(layer "F.Cu")
+		(uuid "9e536962-20a2-4fb9-bdf0-8c8735406a61")
+		(at 65 65)
+		(descr "Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M3")
+		(property "Reference" "H1"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7825e666-b454-4a38-9ec9-c090e1eacbd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_3.2mm_M3"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "1f429a23-0412-480b-94bf-e7ad877d7c5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68933d56-6009-475d-9a37-02662a37ce66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32d9953c-2822-42e9-8c55-6c562b60dddb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "8680213e-93e9-4263-9e79-3af44cee63cb")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "971f36a2-e17d-41a9-be0d-963408f4b73b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3f499237-667c-429e-b445-ed8bb54e88ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "00df7c46-8328-4a9a-be3a-0a9016097a82")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "R_1206_3216Metric"
+		(layer "F.Cu")
+		(uuid "9fcbfa8f-557b-4a85-8699-c5b393806aa1")
+		(at 136 81.22)
+		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R3"
+			(at 0 -1.83 0)
+			(layer "F.SilkS")
+			(uuid "cd077ba0-d642-44dc-9bab-b3d2dff10c50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 0 1.83 0)
+			(layer "F.Fab")
+			(uuid "01abec47-167b-47db-adfe-0dc3b81f8730")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d9494b1-68b4-41e8-a7c6-2fcadace885e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce594844-936e-4c3e-96ff-1db8d68988f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(fp_line
+			(start -0.727064 -0.91)
+			(end 0.727064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4f31ece2-8ec4-43e4-94e5-1993d12a4099")
+		)
+		(fp_line
+			(start -0.727064 0.91)
+			(end 0.727064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "57676a58-7912-4d1b-b20c-8982cf756535")
+		)
+		(fp_line
+			(start -2.28 -1.13)
+			(end 2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b9c5ee35-e87d-4f95-8c02-a0bc1f7417ca")
+		)
+		(fp_line
+			(start -2.28 1.13)
+			(end -2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "76085416-375f-4437-8b78-1d8f115834f0")
+		)
+		(fp_line
+			(start 2.28 -1.13)
+			(end 2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5957e940-a422-463d-93de-3287c34360d6")
+		)
+		(fp_line
+			(start 2.28 1.13)
+			(end -2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e78c77cc-d6f1-437d-a6b3-cac8d1c68414")
+		)
+		(fp_line
+			(start -1.6 -0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a4abf434-f52b-40e9-9b11-25119ec43bf6")
+		)
+		(fp_line
+			(start -1.6 0.8)
+			(end -1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cc1187a2-1ec8-403a-ab8a-c45e160d7531")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8058f79d-efeb-49ea-a0f2-b5d8d92127a8")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e63ca326-2c0b-4c77-8503-a51231617282")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "fbd38e8f-cb77-4c78-b4b4-eb7a10a0f481")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 11 "DIV2")
+			(uuid "b21a838e-8a61-4fd4-9678-d167c7be775e")
+		)
+		(pad "2" smd roundrect
+			(at 1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 10 "DIV1")
+			(uuid "0bf119f5-f515-4c1b-914e-6c71e6b4ae71")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "R_1206_3216Metric"
+		(layer "F.Cu")
+		(uuid "a01299fb-08b7-439b-8d24-8325bf85e161")
+		(at 146 81.22)
+		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R2"
+			(at 0 -1.83 0)
+			(layer "F.SilkS")
+			(uuid "6fcf57d3-48c8-4215-9de0-b82bbfbb63f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 0 1.83 0)
+			(layer "F.Fab")
+			(uuid "95d8b07d-f07a-4038-9365-9ac8166c59e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2cdd93a4-ef27-4704-b4b2-8e456c53a1b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c79d5e30-95eb-45df-bdf5-568635343985")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(fp_line
+			(start -0.727064 -0.91)
+			(end 0.727064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "97d8b710-53f2-47b3-8107-88bc9c2f36e4")
+		)
+		(fp_line
+			(start -0.727064 0.91)
+			(end 0.727064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "18a9fa08-5145-4a03-b558-8acefac94bbc")
+		)
+		(fp_line
+			(start -2.28 -1.13)
+			(end 2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "26ed74aa-abae-45cf-9a90-b7844c84c9df")
+		)
+		(fp_line
+			(start -2.28 1.13)
+			(end -2.28 -1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "49ee9f28-5cc0-4a31-9796-6ed086c689b4")
+		)
+		(fp_line
+			(start 2.28 -1.13)
+			(end 2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a949a46b-829c-47b1-88f9-3e61b13faef1")
+		)
+		(fp_line
+			(start 2.28 1.13)
+			(end -2.28 1.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2e3912f4-94b8-4da8-8ce3-dd511680978a")
+		)
+		(fp_line
+			(start -1.6 -0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bf224bb1-4806-4921-8a1a-6b5b182764b8")
+		)
+		(fp_line
+			(start -1.6 0.8)
+			(end -1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b17917f6-35af-4b7a-a152-b5477d022c93")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fb79a6bb-db63-4c57-952e-ee4c22b27773")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8a0a4877-d0be-49ef-9619-a4ea3d8a970e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ac1636b8-e9c3-480c-8588-b3d3ee8c15c1")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 10 "DIV1")
+			(uuid "c8b8771e-879b-4e28-a0a3-348e0b48e46a")
+		)
+		(pad "2" smd roundrect
+			(at 1.4625 0)
+			(size 1.125 1.75)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.222222)
+			(net 9 "DIV0")
+			(uuid "e524bf53-5294-49f4-ac63-ae706a39bc68")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "bc03aa34-9236-4097-acd2-476d685ac995")
+		(at 78 66)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J4"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "e614c4dc-32df-4c2a-bfd7-3f71016f153b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SEC-"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "fdd9e4fb-3514-40a9-80b7-cb3903e834ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b83d1026-4526-4e86-bc9d-86d3c8c06dc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f6ca0fb-3692-4231-b5b8-d7067210c2f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9839d086-f78d-4a1d-9aae-f3307047594e")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ecccb49b-790d-4c9a-bcb3-1acfc066bd01")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "19538dd4-4331-4eab-bfaf-d300ebc62749")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "edd0f77d-0353-40fa-9ecd-5eae60db5d06")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ea699e09-47b4-4a84-8a0f-887276909e9f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e8f1c45e-856e-4ade-a779-e71a9d00e912")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 3 "SEC-")
+			(uuid "30e220c9-986f-4542-933b-c3dc415aac16")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "c44fdb5e-b323-4f1f-b8c7-de65b4c77b97")
+		(at 164 81.22)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J10"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "fd034ba2-7660-4cfb-870c-2997e4997682")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "HV"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "24a1003c-c89b-4e5a-8df1-8607bd9dc405")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fea46881-5909-4d66-a6e3-839b003bdd76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11bcac35-6a67-430b-b135-c82b8aec4c23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7ebcf0f5-34a8-40a1-a93f-2a8d5ba2516b")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "57630a63-74a4-4bcd-9315-43732d00297d")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2884702d-ef1c-4dbe-abc6-0b15e53194cf")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cd70c796-2554-402f-b555-73cb09c1eca3")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "cd322d8b-6a47-4643-bb7f-7a50c9944fe9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "eea00daa-2cc8-40a6-9008-ce717fd26be0")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 8 "HV")
+			(uuid "87cabe73-9de6-4cdf-aea4-ba99739fa577")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Fiducial_1mm_Mask2mm"
+		(layer "F.Cu")
+		(uuid "ca5731fa-5bca-41b5-9bed-8a01a0a23065")
+		(at 72 103)
+		(descr "Circular Fiducial, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID3"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "779b23fb-e28d-461b-9b15-90d0af6128a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial_1mm_Mask2mm"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "98d0937e-5b58-41d2-8d89-8579cf7363ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fe77bdc-bb6f-4043-8784-713bbcb4a37a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2067c4e8-7e63-44f9-bee3-c4e851670878")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "86997357-6069-47ad-a613-423b7fffc1b9")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f4990f30-1a21-428b-9c09-d56e05668379")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "da6d5d99-754b-4927-9e0a-dd8aa6b74949")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(uuid "22549940-4777-4d4e-989c-b266982d5b8f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Fiducial_1mm_Mask2mm"
+		(layer "F.Cu")
+		(uuid "de5ad253-9d74-4578-ad86-b9386900084d")
+		(at 72 65)
+		(descr "Circular Fiducial, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID1"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8fa6e6da-59ec-4f3a-a39c-802588aec140")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Fiducial_1mm_Mask2mm"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "43eeb296-62b9-41b3-8cd6-f0dbb5c028ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc5b1aec-4859-45ba-995a-9b58e52b246b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "568f93ba-0e6b-40b1-bded-cc297ac6acc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "cb54c58f-4c94-4277-bea4-9a27f5cde7d3")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "6845f5d5-ca2e-4e84-bc9a-43a95a6e27fa")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b8f37ab1-3f47-43b3-b459-7da07031e9fa")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin 0.5)
+			(uuid "603f478b-d7f4-442d-bd5c-347d52dd3410")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm"
+		(layer "F.Cu")
+		(uuid "f0168210-2221-48d2-af9d-cbdb013122be")
+		(at 98 66)
+		(descr "Soldered wire connection, for a single 0.25 mm² wire, basic insulation, conductor diameter 0.65mm, outer diameter 1.7mm, size source Multi-Contact FLEXI-E_0.25 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
+		(tags "connector wire 0.25sqmm")
+		(property "Reference" "J6"
+			(at 0 -2.12 0)
+			(layer "F.SilkS")
+			(uuid "f3d47b38-6ea1-47e8-a462-ffae1c38a10e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SEC+"
+			(at 0 2.12 0)
+			(layer "F.Fab")
+			(uuid "dd753bf4-eed9-488a-8d63-f5df21e78f5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d60ac1b-05db-43d8-943f-518d6fac9556")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1dc3ae78-3858-4384-9aa4-5429c9892767")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
+		(fp_line
+			(start -1.6 -1.42)
+			(end -1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "527b5e6d-ef0e-45b4-a094-632befa460d2")
+		)
+		(fp_line
+			(start -1.6 1.42)
+			(end 1.6 1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f1ef087c-a1e7-4df7-a1ed-7bb3c6df9652")
+		)
+		(fp_line
+			(start 1.6 -1.42)
+			(end -1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e90ee8f5-96bb-4f24-a0a4-228423e17b8a")
+		)
+		(fp_line
+			(start 1.6 1.42)
+			(end 1.6 -1.42)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e30c5051-a9b2-443f-903a-6367629f87d1")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0.85 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "14cc8cf9-877e-4e5b-9b15-5672d95abefc")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ba47d63f-9511-4adc-a1bc-06696facc35a")
+			(effects
+				(font
+					(size 0.42 0.42)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 1.85 1.85)
+			(drill 0.85)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.135135)
+			(net 4 "SEC+")
+			(uuid "34e3ac1a-2f71-4778-b21c-1f5fdcbf6791")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_line
+		(start 75 72.2)
+		(end 100.4 72.2)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2ce8b00a-625f-4ff7-81f4-5a5e93d4e5c5")
+	)
+	(gr_line
+		(start 204.56 76.14)
+		(end 204.56 104.33)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "34bad1a3-98bc-459e-ae98-a3718e9fa496")
+	)
+	(gr_line
+		(start 169 104.33)
+		(end 169 76.14)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "361a1015-3886-442f-b4c4-4edf943b2baf")
+	)
+	(gr_line
+		(start 100.4 97.6)
+		(end 75 97.6)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3dc18f20-008a-4e77-9aaa-22fb7cb54a8d")
+	)
+	(gr_line
+		(start 204.56 104.33)
+		(end 169 104.33)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "53e86f5b-31e3-43f4-92db-beb3c30fc584")
+	)
+	(gr_line
+		(start 169 76.14)
+		(end 204.56 76.14)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "91346d96-abee-406f-ba95-832a21a812db")
+	)
+	(gr_line
+		(start 75 97.6)
+		(end 75 72.2)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9270c632-711c-4052-a869-ff884ac7fb00")
+	)
+	(gr_line
+		(start 100.4 72.2)
+		(end 100.4 97.6)
+		(stroke
+			(width 0.14)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e65cd964-d08b-4094-a7c9-c697fb475159")
+	)
+	(gr_line
+		(start 222 108)
+		(end 60 108)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3ad57efe-b589-4756-a672-409f4aa5cc56")
+	)
+	(gr_line
+		(start 60 108)
+		(end 60 60)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c9224645-2792-44b3-a6fe-70dcea17c872")
+	)
+	(gr_line
+		(start 60 60)
+		(end 222 60)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d09499ff-bbd7-4417-bded-0beead0a9462")
+	)
+	(gr_line
+		(start 222 60)
+		(end 222 108)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ebba27cc-2f42-433c-89b2-a561360d2129")
+	)
+	(gr_text "HV+"
+		(at 164 85 0)
+		(layer "F.SilkS")
+		(uuid "269cc05a-384f-4e41-8c80-28622c98fa58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PS2"
+		(at 180 92 0)
+		(layer "F.SilkS")
+		(uuid "394cfec0-361a-45e0-ae06-90a6f1fd94ea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "LV+"
+		(at 98 103 0)
+		(layer "F.SilkS")
+		(uuid "42f2dfe3-fe7b-4708-94b2-fae3cd75d018")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "NO TOUCH"
+		(at 142 89 0)
+		(layer "F.SilkS")
+		(uuid "4fc457ff-72c8-41c8-b541-8a401a124427")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PS1"
+		(at 88 84 0)
+		(layer "F.SilkS")
+		(uuid "8630061d-94fd-42ec-919b-d4e0e0365100")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PGM"
+		(at 198 67 0)
+		(layer "F.SilkS")
+		(uuid "935ef37e-0c75-429c-9d86-c82492ba9e53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "HV-"
+		(at 164 104 0)
+		(layer "F.SilkS")
+		(uuid "942f8391-0cb4-4caf-a639-e499cd6dd25c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "R1   HV   REVIEW"
+		(at 140 66 0)
+		(layer "F.SilkS")
+		(uuid "9ce19fae-9039-41e6-b542-34f7f79f1f5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(segment
+		(start 90.24 95.06)
+		(end 91 103)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "4f2ba23d-9ae2-483e-aa7a-7ccf42525d90")
+	)
+	(segment
+		(start 85.16 95.06)
+		(end 84 103)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "e803f48b-a630-4465-835d-d71269eebe0a")
+	)
+	(segment
+		(start 77.539999 74.74)
+		(end 78 66)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "78bfd20a-dafc-4b6a-bc94-8e648f84af93")
+	)
+	(segment
+		(start 97.86 74.74)
+		(end 98 66)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 4)
+		(uuid "9902fe58-816c-45ab-8a58-68de8f2ea43a")
+	)
+	(segment
+		(start 190.59 81.22)
+		(end 191 67)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "41e2389e-0e9c-44a0-83e3-040fd356200f")
+	)
+	(segment
+		(start 193.13 87.57)
+		(end 196 84)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "0b7261ce-6ca3-437f-8f06-ee8b200820d4")
+	)
+	(segment
+		(start 206 84)
+		(end 212 83)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "1d0d745f-a784-420c-af44-7db3f1b4d931")
+	)
+	(segment
+		(start 196 84)
+		(end 206 84)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "a1562844-3fed-4254-8de9-dd75325ddbdd")
+	)
+	(segment
+		(start 121.4625 93)
+		(end 130 93)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "0e8f1e57-6c1d-44d2-ab3b-e62c82f0dd21")
+	)
+	(segment
+		(start 202.02 100.27)
+		(end 202.019999 90.11)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "1bf4cedc-00c4-4957-970f-555fc36e8a48")
+	)
+	(segment
+		(start 130 93)
+		(end 137.269999 100.27)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "c7749e8c-3215-4a98-8ff8-837ace61e994")
+	)
+	(segment
+		(start 137.269999 100.27)
+		(end 164 100.27)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "d1510820-c2d9-41b8-9dad-d1c7ae13dc22")
+	)
+	(segment
+		(start 193.13 100.27)
+		(end 164 100.27)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "d54bd797-3292-45a0-ae7f-5f6a3ef67590")
+	)
+	(segment
+		(start 202.019999 90.11)
+		(end 212 94)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "e41fc300-cf89-434b-96bf-858703eef111")
+	)
+	(segment
+		(start 193.13 100.27)
+		(end 202.02 100.27)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 7)
+		(uuid "f47092c4-6e1a-4573-b552-131d64bee3bc")
+	)
+	(segment
+		(start 164 81.22)
+		(end 157.4625 81.22)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 8)
+		(uuid "14e32f7c-9b58-413b-bb1b-11435edbb7d3")
+	)
+	(segment
+		(start 175.35 81.22)
+		(end 164 81.22)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 8)
+		(uuid "ad0b3c63-8d2d-4f31-b044-c3f096b32054")
+	)
+	(segment
+		(start 154.5375 81.22)
+		(end 147.4625 81.22)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 9)
+		(uuid "b07474af-5204-43be-ab27-2b0963b21cec")
+	)
+	(segment
+		(start 144.5375 81.22)
+		(end 137.4625 81.22)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 10)
+		(uuid "8161d26f-8385-4019-8d71-37413ca208b4")
+	)
+	(segment
+		(start 134.5375 81.22)
+		(end 127.4625 81.22)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 11)
+		(uuid "651b3178-db78-42ef-b9ef-241e7810e17d")
+	)
+	(segment
+		(start 115 93)
+		(end 118.5375 93)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 12)
+		(uuid "0d20c7d6-e3a0-468a-890e-2cda99e3dd0c")
+	)
+	(segment
+		(start 118.5375 93)
+		(end 112 93)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 12)
+		(uuid "690332a5-2851-4e90-ba60-1e3a9c3905ca")
+	)
+	(segment
+		(start 115 81.22)
+		(end 115 93)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 12)
+		(uuid "88e83bc9-c534-4805-8b7a-40bbb3ca472e")
+	)
+	(segment
+		(start 124.5375 81.22)
+		(end 115 81.22)
+		(width 0.6)
+		(layer "F.Cu")
+		(net 12)
+		(uuid "92c8dbfd-3617-43e3-98a4-fadd810843da")
+	)
+	(embedded_fonts no)
+)
