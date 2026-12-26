@@ -35,7 +35,7 @@
 [![WL-03 桌面版装配示意，透明上盖与跳跃键，省略外置主控和导线](hardware/v3/desktop.png)](hardware/v3/)
 
 **V3.5 嘉立创半成品版**　[独立工程与文件下载](hardware/v3.5/)　·　[下单图解](hardware/v3.5/order.md)　·　[焊接和分步验收](hardware/v3.5/assembly.md)。工厂贴 62 件，自己焊 219 点。保留原 V3 全手焊版，两个版本任选一个。
-**V5.0 单管辉光评审版**　[后舱、检测与联锁](hardware/v5/rear/) · [代工询价和装配](hardware/v5/rear/order.md) · [早期单管板](hardware/v5/)。高压测试需专业防护，暂缓投板。
+**V5.0 单管辉光评审版**　[执行电路、残压与双锁](hardware/v5/guard/) · [后舱](hardware/v5/rear/) · [代工询价和装配](hardware/v5/guard/factory.md) · [早期单管板](hardware/v5/)。高压测试需专业防护，暂缓投板。
 
 ## WL-001 辉光管版资料
 
