@@ -1,0 +1,21 @@
+﻿group,block_family,operands,intent,validation
+01,Safety Gate Monitoring,SI0 SI1 T0 T1,L_OK,左锁安全通道及错时
+02,Safety Gate Monitoring,SI2 SI3 T2 T3,R_OK,右锁安全通道及错时
+03,NOR,SI4 SI5 SI6 SI7,AUX_OK,只用作辅助一致性
+04,AND,L_OK R_OK AUX_OK SI14 DIAG,GUARD,任何撤销均优先停止
+05,External Device Monitoring,PWR_REQ SI8 T4,SO0,K1镜像反馈
+06,External Device Monitoring,PWR_REQ SI9 T5,SO1,K2镜像反馈
+07,Reset,GUARD SI13 OFF_OK,NEW_START,要求释放后新启动沿
+08,NOR,SI10 SI11,QUIET,不得只检查两端相等
+09,AND,SI10 SI11,BOTH,两端均响应
+10,On-Delay Timer,SETTLE QUIET,BASE_DONE,5000ms
+11,On-Delay Timer,BIAS QUIET,FALL,5000ms后撤SO7
+12,On-Delay Timer,SAMPLE,SAMPLE_BEGIN,15ms
+13,On-Delay Timer,SAMPLE,SAMPLE_END,25ms
+14,On-Delay Timer,REST,RECOVER,2500ms后要求QUIET
+15,RS-FF,FIRST_PASS FAULT,ONE_DONE,每次重新进入清零，第二轮独立响应
+16,RS-FF,VT VR IT IR SI16,PROOF_DONE,检查四次反馈变化及超时
+17,AND,GUARD PROOF_DONE ARM_REQ,SO2,不得用通电时间代替反馈
+18,RS-FF,SI15 K_OFF QUIET,MAINT_ONLY,维护只停机和重测，SO3及SO4禁止
+19,OR,PRE VT VR IT IR RISE RUN,PWR_REQ,仅监控有效时可请求
+20,AND,GUARD BIAS,SO7,两块板共用激励，审查输出诊断脉冲

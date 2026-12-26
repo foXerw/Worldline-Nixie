@@ -1,0 +1,8 @@
+Comment,Designator,Footprint,LCSC Part #
+SS34 40V 3A,D1,SMA,
+1A 32VDC fuse candidate,F1,1206,
+1M 1% 250mW >=200V,"R1,R2,R3,R4,R5,R6,R7,R8",1206,
+453R 0.1% low TCR,R9,0805,
+2.2uF X7R 50V effective >=1uF,C1,1206,
+LR8K4-G,U1,TO-252-2,
+866R 0.1% low TCR,R10,1206,
