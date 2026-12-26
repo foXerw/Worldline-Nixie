@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 690">
+<rect width="1060" height="690" fill="#111a21"/>
+<g fill="#f2eee5" font-family="monospace" font-size="17">
+<text x="42" y="48" fill="#ffbe76">WL–056 A    /    XIAO ESP32C3     •     USB-C 5 V     /     SIGNAL MAP</text>
+<text x="42" y="88" fill="#f2eee5">P1 / P2 numbered from USB end.     R1–R8 = 1 kΩ.     GND = P2.2</text>
+<text x="42" y="145" fill="#f2eee5">P1.2   D1   GPIO3</text>
+<path d="M245 139h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="145" fill="#ffbe76">R1</text>
+<text x="525" y="145" fill="#f2eee5">J1.1</text>
+<text x="650" y="145" fill="#f2eee5">SW1    JUMP     NO → GND</text>
+<text x="42" y="199" fill="#f2eee5">P1.3   D2   GPIO4</text>
+<path d="M245 193h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="199" fill="#ffbe76">R2</text>
+<text x="525" y="199" fill="#f2eee5">J1.2</text>
+<text x="650" y="199" fill="#f2eee5">SW2    MUTE   closed → GND</text>
+<text x="42" y="253" fill="#f2eee5">P1.4   D3   GPIO5</text>
+<path d="M245 247h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="253" fill="#ffbe76">R3</text>
+<text x="525" y="253" fill="#f2eee5">J1.3</text>
+<text x="650" y="253" fill="#f2eee5">ENC1   A</text>
+<text x="42" y="307" fill="#f2eee5">P1.5   D4   GPIO6</text>
+<path d="M245 301h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="307" fill="#ffbe76">R4</text>
+<text x="525" y="307" fill="#f2eee5">J1.4</text>
+<text x="650" y="307" fill="#f2eee5">ENC1   B        C → GND</text>
+<text x="42" y="361" fill="#f2eee5">P1.6   D5   GPIO7</text>
+<path d="M245 355h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="361" fill="#ffbe76">R5</text>
+<text x="525" y="361" fill="#f2eee5">J1.5</text>
+<text x="650" y="361" fill="#f2eee5">ENC1   PUSH     NO → GND</text>
+<text x="42" y="415" fill="#f2eee5">P2.4   D10  GPIO10</text>
+<path d="M245 409h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="415" fill="#ffbe76">R6</text>
+<text x="525" y="415" fill="#f2eee5">J2.1</text>
+<text x="650" y="415" fill="#f2eee5">BZ1    PIEZO → J2.2</text>
+<text x="42" y="469" fill="#f2eee5">P1.7   D6   GPIO21</text>
+<path d="M245 463h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="469" fill="#ffbe76">R7</text>
+<text x="525" y="469" fill="#f2eee5">J3.1</text>
+<text x="650" y="469" fill="#f2eee5">TX     RESERVED / DNP</text>
+<text x="42" y="523" fill="#f2eee5">P2.7   D7   GPIO20</text>
+<path d="M245 517h95v-10h70v20h-70v-10m70 0h100" fill="none" stroke="#80d6bd" stroke-width="2"/>
+<text x="364" y="523" fill="#ffbe76">R8</text>
+<text x="525" y="523" fill="#f2eee5">J3.3</text>
+<text x="650" y="523" fill="#f2eee5">RX     RESERVED / DNP</text>
+<text x="42" y="583" fill="#80d6bd">P2.2 GND  ─────  J1.6 (SW1, SW2, ENC1 C and PUSH return)  /  J2.2  /  J3.2</text>
+<text x="42" y="624" fill="#f2eee5">NC    P1.1 D0    P2.1 VBUS    P2.3 3V3    P2.5 D9    P2.6 D8</text>
+<text x="42" y="662" fill="#ffbe76">INPUT_PULLUP on D1–D5.    J3 = 3.3 V logic only.    No power output.</text>
+</g></svg>

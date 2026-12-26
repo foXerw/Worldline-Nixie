@@ -1,4 +1,6 @@
 """Run from repository root with Chromium, Python Playwright and g++."""
+import sys
+version = "56" if "--v56" in sys.argv else "55"
 from pathlib import Path
 import subprocess, tempfile, shutil
 from playwright.sync_api import sync_playwright
@@ -21,7 +23,7 @@ with sync_playwright() as pw:
     p = browser.new_page(viewport={'width':1200,'height':830})
     errors = []
     p.on('pageerror',lambda e: errors.append(str(e)))
-    html = Path('firmware/v55/index.html').resolve()
+    html = Path(f'firmware/v{version}/index.html').resolve()
     p.route('http://127.0.0.1/',lambda r:r.fulfill(content_type='text/html; charset=utf-8',body=html.read_text()))
     p.goto('http://127.0.0.1/')
     assert p.evaluate('Array.from({length:1701},(_,i)=>frame("0.571024",i,0xfedcba98))') == expected
@@ -42,14 +44,17 @@ with sync_playwright() as pw:
     # Mock HTTP for the embedded build, no device or port required.
     p.route('http://127.0.0.1:8080/',lambda r:r.fulfill(content_type='text/html; charset=utf-8',
         body=html.read_text().replace('DEVICE=false','DEVICE=true')))
-    p.route('http://127.0.0.1:8080/state',lambda r:r.fulfill(json=dict(target='0.571024',elapsed=1680,seed=4)))
-    p.route('http://127.0.0.1:8080/set',lambda r:r.fulfill(json=dict(target='1.048596',elapsed=1680,seed=5)))
+    p.route('http://127.0.0.1:8080/state',lambda r:r.fulfill(json=dict(target='0.571024',elapsed=1680,seed=4,light=75,mute=1)))
+    p.route('http://127.0.0.1:8080/set',lambda r:r.fulfill(json=dict(target='1.048596',elapsed=1680,seed=5,light=75,mute=1)))
     p.goto('http://127.0.0.1:8080/')
     p.wait_for_selector('canvas[aria-label="0.571024"]')
+    if version=="56":
+        assert p.input_value("#light")=="75" and p.is_disabled("#light")
+        assert "静音" in p.inner_text("#status")
     with p.expect_request('http://127.0.0.1:8080/set') as req:
         p.click('nav button:nth-child(2)')
-    assert 'target=1.048596' in req.value.post_data and req.value.headers['x-worldline']=='55'
+    assert 'target=1.048596' in req.value.post_data and req.value.headers['x-worldline']==version
     p.wait_for_selector('canvas[aria-label="1.048596"]')
     assert not errors, errors
     browser.close()
-print('V5.5 OK')
+print(version, 'OK')

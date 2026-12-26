@@ -13,6 +13,8 @@
 
 ## 新手从这里开始
 
+**V5.6 USB-C 实体控制器**　[底板和接线](hardware/v56/) · [下单与装配](hardware/v56/order.md) · [XIAO ESP32C3 固件](firmware/v56/)。首件待验证，先用网页模拟八管。
+
 **V5.5 世界线控制台**　[模拟器和 ESP32 使用教程](firmware/v55/) · [打开网页源码并下载](firmware/v55/index.html)。解压后双击 HTML 体验八管跳跃，无需接线。
 
 **手上还没有零件？** [下载项目 ZIP](https://github.com/foXerw/Worldline-Nixie/archive/refs/heads/main.zip)，解压后用浏览器打开 `docs/practice/lab.html`。点击「世界线跳跃」，试一次自定义读数，再去练四线接法。练习页完全离线，不连接真实设备。
