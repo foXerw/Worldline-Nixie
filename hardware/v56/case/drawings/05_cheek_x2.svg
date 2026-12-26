@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297"><g stroke="#172d37" fill="none" stroke-width=".22" font-family="sans-serif">
+<rect x="8" y="8" width="404" height="281" rx="0"/>
+<text x="18" y="22" font-size="7" fill="#173242" stroke="none">WL–056   /   B     •     05_cheek_x2</text>
+<text x="286" y="21" font-size="4.5" fill="#173242" stroke="none">mm    /    1 : 1    /    TOP +Z    /    A3</text>
+<text x="18" y="34" font-size="4.6" fill="#173242" stroke="none">X × Y × Z     6 × 120 × 50     /     WALNUT   OIL   x2</text>
+<rect x="28" y="49.0" width="6.0" height="120.0" rx="1.5"/>
+<text x="28" y="183" font-size="3.6" fill="#173242" stroke="none">O (0,0)     → X     FRONT     /     Y ↑ REAR</text>
+<text x="31.0" y="45.0" font-size="3.6" fill="#173242" stroke="none">6</text>
+<text x="13" y="109.0" font-size="3.6" fill="#173242" stroke="none">120</text>
+<path d="M28 41.0 L34.0 41.0" stroke="#488188"/>
+<path d="M24 169 L24 49.0" stroke="#488188"/>
+<path d="M28 39.0 L28 44.0" stroke="#488188"/>
+<path d="M34.0 39.0 L34.0 44.0" stroke="#488188"/>
+<path d="M21 169 L26 169" stroke="#488188"/>
+<path d="M21 49.0 L26 49.0" stroke="#488188"/>
+<text x="60" y="120" font-size="3.6" fill="#173242" stroke="none">4 × R1.5 on edges parallel to Z.   Grain along Y.   Bond using 0.3 mm tape.</text>
+<text x="18" y="266" font-size="4" fill="#173242" stroke="none">General ±0.20    /    hole centres ±0.10 per axis    /    holes +0.15, −0.00    /    after finish    /    deburr 0.2 max</text>
+<text x="18" y="280" font-size="3.6" fill="#173242" stroke="none">Check 50 mm scale before using as a template. STEP controls geometry. Review first article before release.</text>
+<path d="M341 278 L391 278" stroke="#488188"/>
+<path d="M341 276 L341 280" stroke="#488188"/>
+<path d="M391 276 L391 280" stroke="#488188"/>
+</g></svg>
