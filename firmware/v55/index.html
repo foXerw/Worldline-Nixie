@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>世界线控制台 · WL–055</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 25%,#272321,#111313 65%);color:#ede8de;font:15px system-ui,sans-serif;min-height:100vh}
+main{width:min(1060px,94%);margin:auto;padding:5vh 0}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #474540;padding-bottom:17px}b,small,footer,#status{font:13px monospace;letter-spacing:1px}b{color:#ffac63}h1{font-size:clamp(22px,3vw,34px);letter-spacing:4px;margin:6px 0 0}
+#status{color:#a5dbbf}#status:before{content:'● ';text-shadow:0 0 9px currentColor}
+canvas{display:block;width:100%;margin:2.5% 0 4%}
+section{background:#1e2020;border:1px solid #414342;padding:clamp(14px,3vw,32px);border-radius:12px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px}
+label,small,footer{color:#b3b5b1}form .row{margin:12px 0}input,button{font:inherit;border:1px solid #505252;border-radius:6px;color:inherit;background:#303233;padding:11px;cursor:pointer}
+button:hover{border-color:#ffae69;color:#ffbe84}input[type=text]{color:#ffc28b;letter-spacing:2px;background:#121414;font:22px monospace;flex:1;width:140px;cursor:text}
+button[type=submit]{background:#ffac62;color:#281c12;font-weight:700;padding:14px 20px}input{accent-color:#ffa565}input[type=range]{width:46%;padding:0}aside{display:grid;gap:13px}nav{display:flex;gap:8px;flex-wrap:wrap}nav button{font:15px monospace;flex:auto}footer{margin:20px 0;line-height:1.6}#msg{color:#ffbe84}
+@media(max-width:740px){section{grid-template-columns:1fr;gap:18px}main{padding:20px 0}canvas{margin:7% 0}nav button{font-size:13px;padding:9px}form .row{gap:6px}}
+</style>
+<main><header><div><b>WL–055　 /　 DIVERGENCE</b><h1>世界线控制台</h1></div><span id="status">离线模拟</span></header>
+<canvas width="2000" height="610" role="img" aria-label="1.048596"></canvas>
+<section><form><label for="target">目标世界线　<small>0.000000 — 9.999999</small></label>
+<div class="row"><input type="text" id="target" inputmode="decimal" autocomplete="off" value="1.048596" required pattern="[0-9][.][0-9]{6}" title="一位数字、小数点、六位数字"><button type="submit">世界线跳跃</button></div>
+<div class="row"><button type="button" id="random">随机跳跃</button><button type="button" id="save">保存为开机值</button></div></form>
+<aside><label>快速切换</label><nav><button>0.571024</button><button>1.048596</button><button>1.130205</button></nav>
+<div class="row"><label for="light">模拟亮度</label><input id="light" type="range" min="25" max="100" value="95"><label><input id="instant" type="checkbox"> 直接切换</label></div></aside></section>
+<footer><span id="msg" role="status">就绪 · 第二管仅显示小数点</span><span>IN-14　×　08　 /　 V5.5</span></footer></main>
+<script>
+'use strict';
+const DEVICE=false, $=s=>document.querySelector(s), canvas=$('canvas'), ctx=canvas.getContext('2d');
+const target=$('#target'),msg=$('#msg'),instant=$('#instant'),light=$('#light');
+instant.checked=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const paths=[
+'M0 -80 C-79 -80 -79 80 0 80 C79 80 79 -80 0 -80',
+'M-36 -48 L4 -80 V80',
+'M-54 -39 C-48 -99 55 -93 53 -38 Q55 -9 16 21 L-53 77 H56',
+'M-50 -78 H49 L-12 -10 C80 -25 76 82 0 80 Q-43 80 -54 42',
+'M30 80 V-80 L-57 31 H59',
+'M47 -78 H-41 L-48 -5 C18 -52 68 0 49 46 C32 90 -35 95 -55 46',
+'M33 -79 Q-56 -20 -53 31 C-49 98 54 96 54 28 C54 -30 -21 -46 -51 10',
+'M-55 -78 H54 Q-8 -8 -18 80',
+'M0 0 C-95 -26 -38 -82 0 -80 C60 -80 73 -30 0 0 C-99 40 -37 82 0 80 C63 80 83 31 0 0',
+'M-33 79 Q56 20 53 -31 C49 -98 -54 -96 -54 -28 C-54 30 21 46 51 -10',
+'M49 77 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0'].map(d=>new Path2D(d));
+function grad(c,x,w,colors){
+ let g=c.createLinearGradient(x,0,x+w,0);
+ colors.forEach((color,i)=>g.addColorStop(i/(colors.length-1),color));return g
+}
+function box(c,x,y,w,h,r,color){c.fillStyle=color;c.beginPath();c.roundRect(x,y,w,h,r);c.fill()}
+const bg=document.createElement('canvas');bg.width=2000;bg.height=610;
+const c=bg.getContext('2d'),metal=['#302820','#aa9273','#5c5146','#312b27','#9b8667','#231f1d'];
+box(c,12,444,1976,148,23,grad(c,0,2000,['#282522','#504940','#332e28','#49423b','#24221f']));
+box(c,12,448,1976,74,21,'#191c19');box(c,20,520,1960,4,2,'#92816a');
+for(let i=0;i<8;i++){
+ c.save();c.translate(195+i*230,259);c.lineJoin='round';
+ box(c,-103,165,206,81,24,'#090908');box(c,-97,153,194,77,19,grad(c,-97,194,metal));
+ for(let j=0;j<5;j++)box(c,-93,177+j*10,186,4,2,'#18130fbb');
+ box(c,-20,-239,40,50,20,'#574b43');box(c,-12,-237,11,33,6,'#b6a494');
+ c.beginPath();c.moveTo(-96,145);c.lineTo(-96,-120);c.bezierCurveTo(-96,-240,96,-240,96,-120);c.lineTo(96,145);c.quadraticCurveTo(96,188,0,180);c.quadraticCurveTo(-96,188,-96,145);c.closePath();
+ c.fillStyle=grad(c,-96,192,['#50453e','#1f1c1a','#0d0c0c','#161313','#211d1b','#151413','#514943']);c.fill();c.strokeStyle='#8b7e6b';c.lineWidth=3;c.stroke();
+ c.save();c.clip();
+ for(let j=-65;j<=65;j+=13)box(c,j,98,5,90,1,'#645042');
+ for(let j of [-73,69])box(c,j,-134,5,283,2,'#8e7054');
+ for(let j of [-136,119])box(c,-78,j,156,14,4,grad(c,-78,156,metal));
+ c.lineWidth=3;c.strokeStyle='#7f655331';
+ for(let p of paths)c.stroke(p);
+ c.beginPath();
+ for(let y=-118;y<118;y+=12)for(let x=-70;x<70;x+=14){
+ let a=x+((y+118)%24===0?7:0);c.moveTo(a,y-8);c.lineTo(a+7,y-4);c.lineTo(a+7,y+4);c.lineTo(a,y+8)}
+ c.strokeStyle='#c093682f';c.lineWidth=1.6;c.stroke();
+ c.restore();
+ c.beginPath();c.moveTo(-78,-92);c.quadraticCurveTo(-81,-167,-27,-182);c.lineCap='round';c.lineWidth=10;c.strokeStyle='#fff9e670';c.stroke();
+ box(c,-87,-64,7,163,4,'#fff9e639');box(c,82,-101,4,216,2,'#fff9e657');
+ c.fillStyle='#d2b995';c.font='23px monospace';c.textAlign='center';c.fillText('V0'+(i+1),0,303);c.restore()
+}
+for(let x of [50,1950]){box(c,x-15,544,30,30,15,grad(c,x-15,30,metal));box(c,x-11,557,22,4,2,'#111')}
+const sprites=paths.map(p=>{
+ const s=document.createElement('canvas');s.width=240;s.height=334;
+ const g=s.getContext('2d');g.translate(120,167);g.lineJoin=g.lineCap='round';
+ let halo=g.createRadialGradient(0,0,0,0,0,116);halo.addColorStop(0,'#ff600031');halo.addColorStop(1,'#ff410000');
+ box(g,-120,-150,240,300,0,halo);
+ for(let [width,blur,color] of [[14,32,'#ff4400'],[9,15,'#ff6700'],[6,6,'#ffae45'],[3,0,'#fff1b5']]){
+ g.shadowBlur=blur;g.shadowColor='#ff5400';g.lineWidth=width;g.strokeStyle=color;g.stroke(p)}
+ return s
+});
+let last='';
+function draw(text){
+ if(last===text)return;last=text;canvas.setAttribute('aria-label',text);
+ ctx.clearRect(0,0,2000,610);ctx.drawImage(bg,0,0);ctx.globalCompositeOperation='lighter';ctx.globalAlpha=Math.min(1,light.value/100);
+ [...text].forEach((ch,i)=>ctx.drawImage(sprites[ch==='.'?10:Number(ch)],75+i*230,92));
+ ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+}
+function frame(value,ms,seed){
+ return [...value].map((ch,i)=>{
+ let n=i?i-1:0;
+ if(i===1||ms>=600+n*180)return ch;
+ return (((seed>>>(4*n))&15)+Math.floor(ms/(50+n*3))*(n%2?3:7))%10
+ }).join('')
+}
+let animation,sequence='',busy=false;
+const valid=s=>/^[0-9]\.[0-9]{6}$/.test(s);
+function show(state,saved=false){
+ const {target:value,elapsed,seed}=state;
+ if(!valid(value))throw Error();
+ sequence=value+'/'+seed;
+ cancelAnimationFrame(animation);
+ const start=performance.now()-elapsed;
+ function paint(){
+  const ms=performance.now()-start;
+  draw(frame(value,ms,seed));
+  if(ms<1680){
+   msg.textContent='跳跃中　→　'+value;
+   animation=requestAnimationFrame(paint)
+  }else msg.textContent=(saved?'开机值已保存':'已稳定')+'　·　'+value
+ }
+ paint()
+}
+light.oninput=()=>{let previous=last;last='';if(previous)draw(previous)};
+async function sync(save=false,poll=false){
+ if(busy){if(!poll)msg.textContent="正在同步，请稍后重试";return}
+ const value=target.value;
+ if(!poll&&!$('form').reportValidity())return;
+ if(!DEVICE){
+  if(save)try{localStorage.setItem('WL55',value)}catch{msg.textContent='浏览器禁止保存，请允许本地存储';return}
+  show({target:value,elapsed:instant.checked?1680:0,seed:Math.random()*4294967296>>>0},save);return
+ }
+ busy=true;
+ try{
+  const opts=poll?{}:{method:'POST',headers:{'X-Worldline':'55'},body:new URLSearchParams({target:value,instant:+instant.checked,save:+save})};
+  const response=await fetch(poll?'/state':'/set',{...opts,signal:AbortSignal.timeout(3000)});
+  if(!response.ok)throw Error();
+  const data=await response.json();
+  if(!poll||sequence!==data.target+'/'+data.seed){
+   if(poll&&document.activeElement!==target)target.value=data.target;
+   show(data,save)
+  }
+  $('#status').textContent='ESP32 已连接 · 串口预览'
+ }catch{
+  $('#status').textContent='请求失败 · 请检查设备连接';
+  if(!poll)msg.textContent='操作未确认，请重试'
+ }finally{busy=false}
+}
+$('form').onsubmit=e=>{e.preventDefault();sync()};
+$('#save').onclick=()=>sync(true);
+$('#random').onclick=()=>{target.value=(Math.floor(Math.random()*1e7)/1e6).toFixed(6);sync()};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{target.value=b.textContent;sync()});
+if(DEVICE){
+ $('#status').textContent='正在连接 ESP32';sync(false,true);setInterval(()=>sync(false,true),900)
+}else{
+ try{const s=localStorage.getItem('WL55');if(valid(s))target.value=s}catch{}
+ draw(target.value)
+}
+</script></html>
