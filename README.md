@@ -13,6 +13,8 @@
 
 ## 新手从这里开始
 
+**V6.0 八管总成评审**　[概念图与机械接口](hardware/v6/) · [原厂询价和验收](hardware/v6/factory.md) · [V5.6 接收端](firmware/v6/)。机芯待原厂定制，尚未点亮真管。
+
 **V5.6 低压首件 C 版**　[合并生产包](hardware/v56/first/) · [采购及开孔](hardware/v56/first/review.md) · [下单教程](hardware/v56/first/order.md)。先试片，后加工正式面板。
 
 **V5.6 USB-C 实体控制器**　[底板和接线](hardware/v56/) · [下单与装配](hardware/v56/order.md) · [XIAO ESP32C3 固件](firmware/v56/)。首件待验证，先用网页模拟八管。

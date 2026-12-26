@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<defs><g id="hole"><circle r="1.9"/><path d="M-3 0h6M0 -3v6"/></g><g id="boss"><circle r="1.8"/><path d="M-3 0h6M0 -3v6"/></g></defs>
+<g font-family="sans-serif" fill="#162b38">
+<text x="22" y="24" font-size="8">WL–060   /   04D   •   OEM REVIEW ONLY   /   A3   1:1   mm</text>
+<text x="22" y="39" font-size="5">TOP VIEW     +Y rear     /     276 × 71.5 × 2     /     datum O = front left of plate</text>
+<g transform="translate(32 139) scale(1 -1)" stroke="#16384c" stroke-width=".24" fill="none">
+<rect width="276" height="71.5"/>
+<use href="#hole" x="5" y="7.5"/><use href="#hole" x="271" y="7.5"/>
+<use href="#hole" x="5" y="65.5"/><use href="#hole" x="271" y="65.5"/>
+<use href="#hole" x="95" y="66.5"/><use href="#hole" x="181" y="66.5"/>
+<g stroke="#a44009"><use href="#boss" x="25" y="12.5"/><use href="#boss" x="251" y="12.5"/>
+<use href="#boss" x="25" y="54.5"/><use href="#boss" x="251" y="54.5"/>
+<rect x="18" y="5.5" width="240" height="56" rx="4" stroke-dasharray="3 2"/></g></g>
+<g font-size="4.5">
+<text x="30" y="149">O    → X      /     front, next to 03C</text>
+<text x="32" y="168">6 × Ø3.8 THRU    X = 5, 271 at both Y = 7.5, 65.5    +    X = 95, 181 at Y = 66.5</text>
+<text x="32" y="181" fill="#a44009">4 × Ø3.6 THRU    X = 25, 251 at both Y = 12.5, 54.5   /   dashed envelope = KEEP SOLID</text>
+<text x="32" y="194">No tube holes. No threads. 6061-T6 brushed, anodized. Deburr 0.2 max. Nominal thickness ±0.10.</text>
+<text x="32" y="207">Hole centres ±0.10 per axis. Diameters +0.15 / 0 after finish. Outline ±0.20. Confirm OEM fixture first.</text>
+<text x="32" y="220">Assembly transform   X + 0    Y + 48.5    Z + 52.   Replaces 04 only. No cutout on the dashed line.</text>
+<text x="32" y="248">Print at actual size. Check scale 50 mm.</text>
+</g></g><path d="M32 254v4m0 -2h50m0 -2v4" stroke="#16384c" stroke-width=".3"/>
+</svg>
