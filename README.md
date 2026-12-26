@@ -13,7 +13,7 @@
 
 ## 新手从这里开始
 
-**V5.6 复古机箱 B**　[零件 STEP、总装和爆炸图](hardware/v56/case/) · [下单](hardware/v56/case/shop.md) · [装配](hardware/v56/case/assembly.md)。八管位置仅供无电试装。
+**V5.6 低压首件 C 版**　[合并生产包](hardware/v56/first/) · [采购及开孔](hardware/v56/first/review.md) · [下单教程](hardware/v56/first/order.md)。先试片，后加工正式面板。
 
 **V5.6 USB-C 实体控制器**　[底板和接线](hardware/v56/) · [下单与装配](hardware/v56/order.md) · [XIAO ESP32C3 固件](firmware/v56/)。首件待验证，先用网页模拟八管。
 

@@ -1,5 +1,7 @@
 # WL-056 A · 从询价到首件验收
 
+**旧版装配示例。新首件按 [C 版下单说明](first/order.md) 和 [C 版物料](first/buy.csv) 执行。**
+
 目标是收到一台已焊、已装、已刷程序、已贴热点密码的控制器。先向[嘉立创](https://www.jlc.com/)人工询价。国际站[混装能力](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)可供参考，国内单台客料、线束、结构装配和烧录均待书面确认。未提交订单。
 
 ## 1　复制给客服
